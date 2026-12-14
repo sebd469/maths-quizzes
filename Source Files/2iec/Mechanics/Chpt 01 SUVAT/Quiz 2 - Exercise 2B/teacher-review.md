@@ -10,8 +10,8 @@ Solutionbank, not the Solomon Pure worksheets. See
 
 Exactly 10 question cards, selected across the full 16-question Exercise 2B: **1, 3, 5, 6, 8, 10, 12, 14, 15, 16**. Multipart source questions remain single cards, with all requested parts included in the correct option.
 
-- Question PDF: `Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf`.
-- Solution PDF: `Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf`; source headings use `Exercise B` rather than `2B`.
+- Question PDF: `Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf`.
+- Solution PDF: `Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf`; source headings use `Exercise B` rather than `2B`.
 - The supplied filenames and existing chapter folder are retained. The textbook pages identify this material as Chapter 2, Kinematics of a particle moving in a straight line; no source file or folder has been renamed.
 - The question PDF is mostly scanned. Relevant pages have been visually inspected; the repeated question text in the solutions was checked against those scans.
 - Copyright in the solutions: © Pearson Education Ltd 2008. Permission to publish these Pearson mechanics questions and worked solutions publicly was separately confirmed by the user on 13 October 2026.
@@ -70,7 +70,7 @@ $$v^2=3^2+2(2.5)(8)=49.$$
 
 Speed is non-negative: $v=\sqrt{49}=7\,\mathrm{m\,s^{-1}}$.
 
-Source: M1, Exercise 2B, Question 1; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 15; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 20 (Exercise B, Question 1).
+Source: M1, Exercise 2B, Question 1; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 15; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 20 (Exercise B, Question 1).
 
 ## 2B Q3
 
@@ -91,7 +91,7 @@ $$0=12^2+2a(36),\qquad a=-2\,\mathrm{m\,s^{-2}}.$$
 
 The deceleration is the positive magnitude $2\,\mathrm{m\,s^{-2}}$.
 
-Source: M1, Exercise 2B, Question 3; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 16; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 22 (Exercise B, Question 3).
+Source: M1, Exercise 2B, Question 3; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 16; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 22 (Exercise B, Question 3).
 
 ## 2B Q5
 
@@ -112,7 +112,7 @@ $$2t^2+11t-40=(2t-5)(t+8)=0.$$
 
 The roots are $t=2.5$ and $t=-8$. Reject the negative elapsed time, leaving $2.5\,\mathrm{s}$.
 
-Source: M1, Exercise 2B, Question 5; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 16; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 24 (Exercise B, Question 5).
+Source: M1, Exercise 2B, Question 5; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 16; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 24 (Exercise B, Question 5).
 
 ## 2B Q6
 
@@ -133,7 +133,7 @@ Use $v^2=u^2+2as$:
 
 $$a=\frac{20^2-15^2}{2(500)}=0.175\,\mathrm{m\,s^{-2}}.$$
 
-Source: M1, Exercise 2B, Question 6; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 16; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 25 (Exercise B, Question 6).
+Source: M1, Exercise 2B, Question 6; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 16; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 25 (Exercise B, Question 6).
 
 ## 2B Q8
 
@@ -152,7 +152,7 @@ Worked solution:
 
 (b) $v=u+at=3.5+3(4)=15.5\,\mathrm{m\,s^{-1}}$.
 
-Source: M1, Exercise 2B, Question 8; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 16; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 27 (Exercise B, Question 8).
+Source: M1, Exercise 2B, Question 8; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 16; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 27 (Exercise B, Question 8).
 
 ## 2B Q10
 
@@ -175,7 +175,7 @@ $$v^2=12^2+2(-0.8)(45)=72.$$
 
 Hence the speed is $\sqrt{72}=8.48528\ldots\approx8.49\,\mathrm{m\,s^{-1}}$ (3 s.f.). It is not half the initial speed.
 
-Source: M1, Exercise 2B, Question 10; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 16; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 29 (Exercise B, Question 10).
+Source: M1, Exercise 2B, Question 10; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 16; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 29 (Exercise B, Question 10).
 
 ## 2B Q12
 
@@ -196,7 +196,7 @@ $$(t-4)(t-8)=0,\qquad t=4\,\mathrm{s}\text{ or }8\,\mathrm{s}.$$
 
 (b) $v=12-2t$, so the velocities are $+4\,\mathrm{m\,s^{-1}}$ at $t=4$ and $-4\,\mathrm{m\,s^{-1}}$ at $t=8$. The second crossing is on the return journey.
 
-Source: M1, Exercise 2B, Question 12; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 16; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 31 (Exercise B, Question 12).
+Source: M1, Exercise 2B, Question 12; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 16; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 31 (Exercise B, Question 12).
 
 ## 2B Q14
 
@@ -221,7 +221,7 @@ The crossing times are $2.5$ and $4.5\,\mathrm{s}$, a difference of $2\,\mathrm{
 
 The distance out and back is $2(24.5-22.5)=4\,\mathrm{m}$, although net displacement is zero.
 
-Source: M1, Exercise 2B, Question 14; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 17; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 33 (Exercise B, Question 14).
+Source: M1, Exercise 2B, Question 14; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 17; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 33 (Exercise B, Question 14).
 
 ## 2B Q15
 
@@ -246,7 +246,7 @@ $$t=\frac{20-8\sqrt2}{0.34}.$$
 
 This is $25.5479\ldots\,\mathrm{s}$, so $t=25.5\,\mathrm{s}$ (3 s.f.). Keep unrounded values until the final step.
 
-Source: M1, Exercise 2B, Question 15; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 17; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 34 (Exercise B, Question 15).
+Source: M1, Exercise 2B, Question 15; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 17; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 34 (Exercise B, Question 15).
 
 ## 2B Q16
 
@@ -275,4 +275,4 @@ Reject $t=-\frac14$; the applicable meeting time is $6\,\mathrm{s}$, measured fr
 
 (c) $s_P=4(6)+6^2=60\,\mathrm{m}$.
 
-Source: M1, Exercise 2B, Question 16; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 17; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF pages 35–36 (Exercise B, Question 16).
+Source: M1, Exercise 2B, Question 16; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 17; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF pages 35–36 (Exercise B, Question 16).

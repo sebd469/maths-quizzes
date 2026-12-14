@@ -10,8 +10,8 @@ Solutionbank, not the Solomon Pure worksheets. See
 
 Exactly 10 question cards, selected across the full 16-question Exercise 2C: **1, 2, 4, 6, 8, 10, 11, 12, 15, 16**. Multipart source questions remain single cards, with all requested parts included in the correct option.
 
-- Question PDF: `Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf`.
-- Solution PDF: `Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf`; source headings use `Exercise C` rather than `2C`.
+- Question PDF: `Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf`.
+- Solution PDF: `Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf`; source headings use `Exercise C` rather than `2C`.
 - The supplied filenames and existing chapter folder are retained. The textbook pages identify this material as Chapter 2, Kinematics of a particle moving in a straight line; no source file or folder has been renamed.
 - The question PDF is mostly scanned. Relevant pages have been visually inspected; the repeated question text in the solutions was checked against those scans.
 - Copyright in the solutions: © Pearson Education Ltd 2008. Permission to publish these Pearson mechanics questions and worked solutions publicly was separately confirmed by the user on 13 October 2026.
@@ -69,7 +69,7 @@ From $v^2=u^2+2as$, $0=14^2-19.6s$.
 
 $$s=\frac{196}{19.6}=10\,\mathrm{m}.$$
 
-Source: M1, Exercise 2C, Question 1; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 23; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 37 (Exercise C, Question 1).
+Source: M1, Exercise 2C, Question 1; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 23; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 37 (Exercise C, Question 1).
 
 ## 2C Q2
 
@@ -90,7 +90,7 @@ $$50=\frac12(9.8)t^2=4.9t^2.$$
 
 The positive root is $t=\sqrt{50/4.9}=3.19438\ldots$, so $t=3.2\,\mathrm{s}$ (2 s.f.).
 
-Source: M1, Exercise 2C, Question 2; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 23; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 38 (Exercise C, Question 2).
+Source: M1, Exercise 2C, Question 2; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 23; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 38 (Exercise C, Question 2).
 
 ## 2C Q4
 
@@ -111,7 +111,7 @@ $$0=20t-4.9t^2=t(20-4.9t).$$
 
 Reject $t=0$, the launch instant. The flight time is $20/4.9=4.08163\ldots\approx4.1\,\mathrm{s}$ (2 s.f.), not just the time to the highest point.
 
-Source: M1, Exercise 2C, Question 4; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 23; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 40 (Exercise C, Question 4).
+Source: M1, Exercise 2C, Question 4; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 23; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 40 (Exercise C, Question 4).
 
 ## 2C Q6
 
@@ -132,7 +132,7 @@ Take upwards as positive; at the highest point $v=0$.
 
 (b) $0=24-9.8t$, so $t=24/9.8=2.44898\ldots\approx2.4\,\mathrm{s}$ (2 s.f.).
 
-Source: M1, Exercise 2C, Question 6; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 23; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 42 (Exercise C, Question 6).
+Source: M1, Exercise 2C, Question 6; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 23; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 42 (Exercise C, Question 6).
 
 ## 2C Q8
 
@@ -157,7 +157,7 @@ $$t=\frac{\sqrt{1584}-4}{9.8}.$$
 
 Thus $t=3.65301\ldots\approx3.7\,\mathrm{s}$ (2 s.f.).
 
-Source: M1, Exercise 2C, Question 8; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 23; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 44 (Exercise C, Question 8).
+Source: M1, Exercise 2C, Question 8; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 23; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 44 (Exercise C, Question 8).
 
 ## 2C Q10
 
@@ -178,7 +178,7 @@ $$s=21(4.5)-4.9(4.5)^2=-4.725\,\mathrm{m}.$$
 
 The ground is below the launch point. The requested height is the positive magnitude $4.725\approx4.7\,\mathrm{m}$ (2 s.f.), not the signed displacement.
 
-Source: M1, Exercise 2C, Question 10; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 23; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 46 (Exercise C, Question 10).
+Source: M1, Exercise 2C, Question 10; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 23; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 46 (Exercise C, Question 10).
 
 ## 2C Q11
 
@@ -205,7 +205,7 @@ The negative root is not an elapsed flight time. The positive root gives $t\appr
 
 Total distance $=2h+3=29.1224\ldots\approx29\,\mathrm{m}$ (2 s.f.). Keep full precision until the final rounding.
 
-Source: M1, Exercise 2C, Question 11; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 23; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 47 (Exercise C, Question 11).
+Source: M1, Exercise 2C, Question 11; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 23; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 47 (Exercise C, Question 11).
 
 ## 2C Q12
 
@@ -232,7 +232,7 @@ The crossing times are $1.09847\ldots$ and $3.90153\ldots\,\mathrm{s}$. Between 
 
 Their difference is $2.80306\ldots\approx2.8\,\mathrm{s}$ (2 s.f.).
 
-Source: M1, Exercise 2C, Question 12; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 23; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 48 (Exercise C, Question 12).
+Source: M1, Exercise 2C, Question 12; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 23; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 48 (Exercise C, Question 12).
 
 ## 2C Q15
 
@@ -261,7 +261,7 @@ $$h_2=\frac{7.875^2}{19.6}=3.1640625\,\mathrm{m}.$$
 
 So $h_2\approx3.2\,\mathrm{m}$ (2 s.f.). The height ratio per rebound is $(\frac34)^2$, not $\frac34$.
 
-Source: M1, Exercise 2C, Question 15; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 24; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF pages 51–52 (Exercise C, Question 15).
+Source: M1, Exercise 2C, Question 15; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 24; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF pages 51–52 (Exercise C, Question 15).
 
 ## 2C Q16
 
@@ -286,4 +286,4 @@ $$s_Q=20(t-1)-4.9(t-1)^2.$$
 
 (b) Substitute the unrounded time into $s_P=12t-4.9t^2$. This gives $s_P\approx7.2\,\mathrm{m}$ (2 s.f.).
 
-Source: M1, Exercise 2C, Question 16; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 24; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 53 (Exercise C, Question 16).
+Source: M1, Exercise 2C, Question 16; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 24; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 53 (Exercise C, Question 16).

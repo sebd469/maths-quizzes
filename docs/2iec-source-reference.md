@@ -1,6 +1,6 @@
 # 2iec source reference and release history
 
-Last updated: 13 October 2026. The user explicitly confirmed the subject/source
+Last updated: 14 December 2026. The user explicitly confirmed the subject/source
 mapping below. Use this as the central reference when creating or reviewing
 future 2iec quizzes, together with `AGENTS.md` and the create/review prompts.
 
@@ -22,8 +22,8 @@ from a copyright date alone.
 
 ### Mechanics: Edexcel M1
 
-Existing website topic: `2iec/Mechanics Chapt 01 SUVAT/`.
-Shared local sources: `Source Files/2iec/Mechanics Chapt 01 SUVAT/`.
+Existing website topic: `2iec/Mechanics/Chpt 01 SUVAT/`.
+Shared local sources: `Source Files/2iec/Mechanics/Chpt 01 SUVAT/`.
 
 | File | Role and exact source references |
 |---|---|
@@ -45,8 +45,8 @@ the Quiz 3 teacher review.
 
 ### Pure: Solomon worksheets
 
-Existing website topic: `2iec/Pure Chapt 01 Quadratics/`.
-Shared local sources: `Source Files/2iec/Pure Chapt 01 Quadratics/`.
+Existing website topic: `2iec/Pure 1/Chpt 01 Quadratics/`.
+Shared local sources: `Source Files/2iec/Pure 1/Chpt 01 Quadratics/`.
 
 | File | Role and exact source references |
 |---|---|
@@ -130,3 +130,7 @@ Source PDFs and extracted text remain local and are excluded from quiz
 commits. After future publication, update the relevant build notes and teacher
 review with the actual release date and commit, and update this register if
 sources, coverage, permissions or verification status change.
+
+## Structure update - 14 December 2026
+
+The user explicitly requested subject folders. Current navigation and folders are `2iec/Pure 1/Chpt 01 Quadratics/`, `2iec/Pure 1/Chapter 08 Differentiation/` and `2iec/Mechanics/Chpt 01 SUVAT/`. Local sources mirror these paths under `Source Files/`. This request supersedes earlier guidance to retain the former flat chapter-folder names. Original source PDF filenames and their content remain unchanged; SHA-256 checks confirmed all moved PDFs. Existing chapter and quiz URLs redirect to their canonical locations. Result-service aliases preserve submissions from old quiz tabs. The M1 book's printed chapter/exercise references are unchanged.

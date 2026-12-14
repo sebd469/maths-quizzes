@@ -127,15 +127,15 @@ browser/classroom checks.
 
 Prepared on 13 October 2026 using the existing scripts and shared template.
 Title and folder: `Solving Equations`, under
-`2iec/Pure Chapt 01 Quadratics/`.
+`2iec/Pure 1/Chpt 01 Quadratics/`.
 
 | Item | Exact reference |
 |---|---|
 | Scope | C1 Algebra, Worksheet E, Exercise 6(a)–(l), exactly 12 questions |
 | Source family | Solomon Press worksheets for 2iec Pure; not the M1 mechanics book |
-| Questions | `Source Files/2iec/Pure Chapt 01 Quadratics/C1 Algebra - Questions.pdf`, PDF page 8 |
-| Worked answers | `Source Files/2iec/Pure Chapt 01 Quadratics/C1 Algebra - Answers.pdf`, PDF page 13, headed `Answers - Worksheet E`, page 3 |
-| Teacher review | `Source Files/2iec/Pure Chapt 01 Quadratics/Solving Equations/teacher-review.md` |
+| Questions | `Source Files/2iec/Pure 1/Chpt 01 Quadratics/C1 Algebra - Questions.pdf`, PDF page 8 |
+| Worked answers | `Source Files/2iec/Pure 1/Chpt 01 Quadratics/C1 Algebra - Answers.pdf`, PDF page 13, headed `Answers - Worksheet E`, page 3 |
+| Teacher review | `Source Files/2iec/Pure 1/Chpt 01 Quadratics/Solving Equations/teacher-review.md` |
 
 The key treats solutions as real: 6(h) rejects `x^2 = -1`, and 6(i) rejects
 `x^2 = -2`. Its factorisations and real solution sets agree with independent

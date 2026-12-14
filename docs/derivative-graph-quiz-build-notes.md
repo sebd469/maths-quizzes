@@ -4,10 +4,10 @@ Teacher-approved release, 14 December 2026. After reviewing the iPad layout and 
 
 ## Files and rebuilding
 
-- Quiz: `2iec/pure1/chapter 8/Match the Derivative Graph/`.
-- Subject and chapter menus: `2iec/pure1/index.html`, `2iec/pure1/chapter 8/index.html`.
+- Quiz: `2iec/Pure 1/Chapter 08 Differentiation/Match the Derivative Graph/`.
+- Subject and chapter menus: `2iec/pure1/index.html`, `2iec/Pure 1/Chapter 08 Differentiation/index.html`.
 - Class menu links to Pure 1. Existing Quadratics paths are preserved, with a back link to the new subject menu.
-- Review: `Source Files/2iec/pure1/chapter 8/Match the Derivative Graph/teacher-review.md`.
+- Review: `Source Files/2iec/Pure 1/Chapter 08 Differentiation/Match the Derivative Graph/teacher-review.md`.
 - Authoritative web question data: `quiz-data.json` beside the page. Questions are original.
 - Run `python3 scripts/build-derivative-graph-quiz.py` to check the coefficients, generate the 100 SVGs and render the shared template. This command never commits or deploys.
 - Then run `python3 scripts/build-results-registry.py`. The new path must have total 20.
@@ -24,4 +24,4 @@ The user authorised commit, push and publication on 14 December 2026. Release on
 
 ## Compact iPad revision
 
-On 14 December 2026, the user requested smaller sketch windows, two rows on iPad and red derivative graphs. The graph layout now caps at 660 pixels and switches to original/A/B above C/D at 700 pixels. All 20 questions were checked at 768 and 1024 pixels: two rows, square 194-pixel graph images and no horizontal overflow. Axis numbers were enlarged for the compact SVG display. Original curves remain blue and all 80 derivative choices are red. The latest screenshot is `Source Files/2iec/pure1/chapter 8/Match the Derivative Graph/preview/ipad-preview.jpg`. This iPad revision was subsequently approved for commit, push and publication.
+On 14 December 2026, the user requested smaller sketch windows, two rows on iPad and red derivative graphs. The graph layout now caps at 660 pixels and switches to original/A/B above C/D at 700 pixels. All 20 questions were checked at 768 and 1024 pixels: two rows, square 194-pixel graph images and no horizontal overflow. Axis numbers were enlarged for the compact SVG display. Original curves remain blue and all 80 derivative choices are red. The latest screenshot is `Source Files/2iec/Pure 1/Chapter 08 Differentiation/Match the Derivative Graph/preview/ipad-preview.jpg`. This iPad revision was subsequently approved for commit, push and publication.

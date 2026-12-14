@@ -32,6 +32,13 @@ for name in sorted(set(paths)):
         raise ValueError(f'Could not count questions in {name}')
     title = html.unescape(re.search(r'<h1[^>]*>(.*?)</h1>', text, re.S)[1])
     registry['/' + name] = {'title': title, 'total': count}
+aliases_file = root / 'cloudflare/quiz-results/quiz-aliases.json'
+if aliases_file.exists():
+    for alias, canonical in json.loads(aliases_file.read_text()).items():
+        if canonical not in registry:
+            raise ValueError(f'Alias target is not a quiz: {canonical}')
+        registry[alias] = dict(registry[canonical])
+registry = dict(sorted(registry.items()))
 output = root / 'cloudflare/quiz-results/quizzes.mjs'
 output.write_text('// Public quiz identifiers only; no student data or answer keys.\nexport default ' + json.dumps(registry, indent=2) + ';\n')
 print(f'Registered {len(registry)} quizzes')

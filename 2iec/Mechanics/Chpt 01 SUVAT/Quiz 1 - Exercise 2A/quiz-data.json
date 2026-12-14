@@ -1,9 +1,9 @@
 {
   "quiz": {
     "title": "Quiz 1 - Exercise 2A",
-    "course": "2iec Maths — Mechanics Chapt 01 SUVAT",
-    "topic": "Mechanics Chapt 01 SUVAT",
-    "source_reference": "M1, Kinematics of a particle moving in a straight line, Exercise 2A, Questions 1, 3, 5, 7, 9, 10, 13, 14, 15, 16. Questions: Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf. Worked solutions: Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf (Exercise A). © Pearson Education Ltd 2008.",
+    "course": "2IEC - Mechanics - Chpt 01 SUVAT",
+    "topic": "Chpt 01 SUVAT",
+    "source_reference": "M1, Kinematics of a particle moving in a straight line, Exercise 2A, Questions 1, 3, 5, 7, 9, 10, 13, 14, 15, 16. Questions: Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf. Worked solutions: Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf (Exercise A). © Pearson Education Ltd 2008.",
     "instructions": "Use constant-acceleration models and SI units unless another unit is requested. Give exact answers unless a rounding instruction is stated. Deceleration is a positive magnitude; signed velocity depends on the chosen direction. Where a question has several parts, choose the option with every part correct."
   },
   "questions": [
@@ -21,7 +21,7 @@
       "answer": 1,
       "solution": "\\(20\\,\\mathrm{m\\,s^{-1}}\\)",
       "working": "<p>Use \\(v=u+at\\) with \\(u=2\\), \\(a=3\\) and \\(t=6\\).</p><p>\\[v=2+3(6)=20\\,\\mathrm{m\\,s^{-1}}.\\]</p>",
-      "source_ref": "M1, Exercise 2A, Question 1; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 1 (Exercise A, Question 1)."
+      "source_ref": "M1, Exercise 2A, Question 1; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 1 (Exercise A, Question 1)."
     },
     {
       "id": "m1-2a-q03",
@@ -37,7 +37,7 @@
       "answer": 3,
       "solution": "\\(0.625\\,\\mathrm{m\\,s^{-2}}\\)",
       "working": "<p>Take the initial direction of motion as positive. From \\(v=u+at\\),</p><p>\\[0=10+16a,\\qquad a=-0.625\\,\\mathrm{m\\,s^{-2}}.\\]</p><p>Deceleration is the positive magnitude: \\(0.625\\,\\mathrm{m\\,s^{-2}}\\).</p>",
-      "source_ref": "M1, Exercise 2A, Question 3; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 3 (Exercise A, Question 3)."
+      "source_ref": "M1, Exercise 2A, Question 3; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 3 (Exercise A, Question 3)."
     },
     {
       "id": "m1-2a-q05",
@@ -53,7 +53,7 @@
       "answer": 0,
       "solution": "\\(20\\,\\mathrm{m\\,s^{-1}}\\)",
       "working": "<p>Use \\(s=\\frac{u+v}{2}t\\).</p><p>\\[360=\\frac{u+28}{2}(15).\\]</p><p>Thus \\(u+28=48\\), so the initial speed is \\(20\\,\\mathrm{m\\,s^{-1}}\\).</p>",
-      "source_ref": "M1, Exercise 2A, Question 5; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 5 (Exercise A, Question 5)."
+      "source_ref": "M1, Exercise 2A, Question 5; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 5 (Exercise A, Question 5)."
     },
     {
       "id": "m1-2a-q07",
@@ -69,7 +69,7 @@
       "answer": 2,
       "solution": "a) \\(9\\,\\mathrm{m\\,s^{-1}}\\); b) \\(72\\,\\mathrm{m}\\)",
       "working": "<p>(a) \\(v=u+at=3+0.5(12)=9\\,\\mathrm{m\\,s^{-1}}\\).</p><p>(b) Use the mean velocity:</p><p>\\[s=\\frac{3+9}{2}(12)=72\\,\\mathrm{m}.\\]</p>",
-      "source_ref": "M1, Exercise 2A, Question 7; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 7 (Exercise A, Question 7)."
+      "source_ref": "M1, Exercise 2A, Question 7; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 7 (Exercise A, Question 7)."
     },
     {
       "id": "m1-2a-q09",
@@ -85,7 +85,7 @@
       "answer": 1,
       "solution": "a) \\(9.2\\,\\mathrm{m\\,s^{-1}}\\); b) \\(33.6\\,\\mathrm{m}\\)",
       "working": "<p>Take A to B as positive, so \\(a=-1.2\\,\\mathrm{m\\,s^{-2}}\\).</p><p>(a) \\(2=u-1.2(6)\\), giving \\(u=9.2\\,\\mathrm{m\\,s^{-1}}\\).</p><p>(b) \\[s=\\frac{9.2+2}{2}(6)=33.6\\,\\mathrm{m}.\\]</p>",
-      "source_ref": "M1, Exercise 2A, Question 9; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 9 (Exercise A, Question 9)."
+      "source_ref": "M1, Exercise 2A, Question 9; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 9 (Exercise A, Question 9)."
     },
     {
       "id": "m1-2a-q10",
@@ -101,7 +101,7 @@
       "answer": 0,
       "solution": "a) \\(18\\,\\mathrm{km\\,h^{-1}}\\); b) \\(312.5\\,\\mathrm{m}\\)",
       "working": "<p>Convert first: \\(72\\,\\mathrm{km\\,h^{-1}}=20\\,\\mathrm{m\\,s^{-1}}\\).</p><p>(a) \\(v=20-0.6(25)=5\\,\\mathrm{m\\,s^{-1}}\\). Multiply by \\(3.6\\) to obtain \\(18\\,\\mathrm{km\\,h^{-1}}\\).</p><p>(b) \\[s=\\frac{20+5}{2}(25)=312.5\\,\\mathrm{m}.\\]</p>",
-      "source_ref": "M1, Exercise 2A, Question 10; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 10 (Exercise A, Question 10)."
+      "source_ref": "M1, Exercise 2A, Question 10; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 10 (Exercise A, Question 10)."
     },
     {
       "id": "m1-2a-q13",
@@ -117,7 +117,7 @@
       "answer": 3,
       "solution": "a) \\(0.25\\,\\mathrm{m\\,s^{-2}}\\); b) \\(16\\,\\mathrm{s}\\); c) \\(234\\,\\mathrm{m}\\)",
       "working": "<p>(a) \\(a=\\frac{7-2}{20}=0.25\\,\\mathrm{m\\,s^{-2}}\\).</p><p>(b) \\(t_{BC}=\\frac{11-7}{0.25}=16\\,\\mathrm{s}\\).</p><p>(c) The total time is \\(20+16=36\\,\\mathrm{s}\\).</p><p>\\[AC=\\frac{2+11}{2}(36)=234\\,\\mathrm{m}.\\]</p>",
-      "source_ref": "M1, Exercise 2A, Question 13; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 10; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF pages 13–14 (Exercise A, Question 13)."
+      "source_ref": "M1, Exercise 2A, Question 13; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 10; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF pages 13–14 (Exercise A, Question 13)."
     },
     {
       "id": "m1-2a-q14",
@@ -133,7 +133,7 @@
       "answer": 2,
       "solution": "a) \\(19\\,\\mathrm{m\\,s^{-1}}\\); b) \\(2.4\\,\\mathrm{m\\,s^{-2}}\\); c) \\(430\\,\\mathrm{m}\\)",
       "working": "<p>(a) \\(v_B=1+1.5(12)=19\\,\\mathrm{m\\,s^{-1}}\\).</p><p>(b) \\(a_{BC}=\\frac{43-19}{10}=2.4\\,\\mathrm{m\\,s^{-2}}\\).</p><p>(c) Calculate each stage separately; the accelerations differ.</p><p>\\[AB=\\frac{1+19}{2}(12)=120\\,\\mathrm{m}.\\]</p><p>\\[BC=\\frac{19+43}{2}(10)=310\\,\\mathrm{m}.\\]</p><p>Therefore \\(AC=120+310=430\\,\\mathrm{m}\\).</p>",
-      "source_ref": "M1, Exercise 2A, Question 14; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 10; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF pages 15–16 (Exercise A, Question 14)."
+      "source_ref": "M1, Exercise 2A, Question 14; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 10; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF pages 15–16 (Exercise A, Question 14)."
     },
     {
       "id": "m1-2a-q15",
@@ -149,7 +149,7 @@
       "answer": 0,
       "solution": "a) \\(x=0.25\\); b) \\(150\\,\\mathrm{m}\\)",
       "working": "<p>(a) \\(5=0+20x\\), so \\(x=0.25\\).</p><p>(b) The first stage covers \\(\\frac{0+5}{2}(20)=50\\,\\mathrm{m}\\).</p><p>The second stage has acceleration \\(-0.125\\,\\mathrm{m\\,s^{-2}}\\), so its duration is \\(5/0.125=40\\,\\mathrm{s}\\).</p><p>Its distance is \\(\\frac{5+0}{2}(40)=100\\,\\mathrm{m}\\). Total distance: \\(50+100=150\\,\\mathrm{m}\\).</p>",
-      "source_ref": "M1, Exercise 2A, Question 15; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 10; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 17 (Exercise A, Question 15)."
+      "source_ref": "M1, Exercise 2A, Question 15; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 10; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 17 (Exercise A, Question 15)."
     },
     {
       "id": "m1-2a-q16",
@@ -165,7 +165,7 @@
       "answer": 1,
       "solution": "a) \\(\\frac{t_1}{t_2}=\\frac{2}{3}\\); b) \\(500\\,\\mathrm{m}\\)",
       "working": "<p>(a) From \\(v=u+at\\), \\(at_1=30-20=10\\) and \\(at_2=45-30=15\\). Divide to obtain \\(\\frac{t_1}{t_2}=\\frac{10}{15}=\\frac{2}{3}\\).</p><p>(b) Since \\(t_1+t_2=50\\), \\(t_1=\\frac{2}{5}(50)=20\\,\\mathrm{s}\\).</p><p>\\[AB=\\frac{20+30}{2}(20)=500\\,\\mathrm{m}.\\]</p>",
-      "source_ref": "M1, Exercise 2A, Question 16; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 10; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF pages 18–19 (Exercise A, Question 16)."
+      "source_ref": "M1, Exercise 2A, Question 16; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 10; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF pages 18–19 (Exercise A, Question 16)."
     }
   ]
 }

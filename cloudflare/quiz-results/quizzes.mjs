@@ -16,6 +16,30 @@ export default {
     "title": "Quiz 3 - Exercise 2C",
     "total": 10
   },
+  "/2iec/Mechanics/Chpt 01 SUVAT/Quiz 1 - Exercise 2A/index.html": {
+    "title": "Quiz 1 - Exercise 2A",
+    "total": 10
+  },
+  "/2iec/Mechanics/Chpt 01 SUVAT/Quiz 2 - Exercise 2B/index.html": {
+    "title": "Quiz 2 - Exercise 2B",
+    "total": 10
+  },
+  "/2iec/Mechanics/Chpt 01 SUVAT/Quiz 3 - Exercise 2C/index.html": {
+    "title": "Quiz 3 - Exercise 2C",
+    "total": 10
+  },
+  "/2iec/Pure 1/Chapter 08 Differentiation/Match the Derivative Graph/index.html": {
+    "title": "Match the Derivative Graph",
+    "total": 20
+  },
+  "/2iec/Pure 1/Chpt 01 Quadratics/Discriminant Quiz/index.html": {
+    "title": "Discriminant Quiz",
+    "total": 10
+  },
+  "/2iec/Pure 1/Chpt 01 Quadratics/Solving Equations/index.html": {
+    "title": "Solving Equations",
+    "total": 12
+  },
   "/2iec/Pure Chapt 01 Quadratics/Discriminant Quiz/index.html": {
     "title": "Discriminant Quiz",
     "total": 10

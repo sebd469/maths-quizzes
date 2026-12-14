@@ -33,7 +33,7 @@ Solomon worksheets. The user confirmed this Mechanics/Pure source distinction
 on 13 October 2026; see `docs/2iec-source-reference.md` for the central register.
 
 Keep shared PDFs unchanged under
-`Source Files/2iec/Mechanics Chapt 01 SUVAT/`:
+`Source Files/2iec/Mechanics/Chpt 01 SUVAT/`:
 
 - `M1 chapter 1 exercises.pdf`: mostly scanned textbook pages. Exercise 2A is
   on PDF pages 9–10, Exercise 2B on pages 15–17, and Exercise 2C on pages 23–24.
@@ -92,9 +92,9 @@ worked solution. The other selected subparts remain intact.
 ## Files and release state
 
 Each quiz lives at
-`2iec/Mechanics Chapt 01 SUVAT/<quiz title>/quiz-data.json`, with generated
+`2iec/Mechanics/Chpt 01 SUVAT/<quiz title>/quiz-data.json`, with generated
 `index.html` beside it. Matching `teacher-review.md` files are under
-`Source Files/2iec/Mechanics Chapt 01 SUVAT/<quiz title>/`.
+`Source Files/2iec/Mechanics/Chpt 01 SUVAT/<quiz title>/`.
 The 2iec menu links to a new mechanics chapter menu, which links to all three
 quizzes. All quiz back links return to that chapter.
 

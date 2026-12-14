@@ -9,8 +9,8 @@ Source family: Solomon Press worksheets and their matching worked answers for
 `docs/2iec-source-reference.md` for the shared source policy and release history.
 
 - Exactly 12 questions: C1 Algebra, Worksheet E, Exercise 6(a)–(l).
-- Questions: `Source Files/2iec/Pure Chapt 01 Quadratics/C1 Algebra - Questions.pdf`, PDF page 8.
-- Worked answers: `Source Files/2iec/Pure Chapt 01 Quadratics/C1 Algebra - Answers.pdf`, PDF page 13, headed `Answers - Worksheet E`, page 3.
+- Questions: `Source Files/2iec/Pure 1/Chpt 01 Quadratics/C1 Algebra - Questions.pdf`, PDF page 8.
+- Worked answers: `Source Files/2iec/Pure 1/Chpt 01 Quadratics/C1 Algebra - Answers.pdf`, PDF page 13, headed `Answers - Worksheet E`, page 3.
 - Copyright notice in both sources: © Solomon Press. Permission to reproduce the questions and worked solutions publicly was confirmed by the user on 13 October 2026.
 - Shared source PDFs stay in the chapter folder, unchanged; no source PDF or extracted text is included in the quiz folder.
 - Original equations and the answer key's factorisation steps are retained. Explanations add denominator restrictions and checking against the original equation.

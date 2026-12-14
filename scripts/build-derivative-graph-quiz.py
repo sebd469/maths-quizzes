@@ -10,8 +10,8 @@ import re
 import subprocess
 
 ROOT = Path(__file__).resolve().parent.parent
-QUIZ = ROOT / '2iec/pure1/chapter 8/Match the Derivative Graph'
-REVIEW = ROOT / 'Source Files/2iec/pure1/chapter 8/Match the Derivative Graph'
+QUIZ = ROOT / '2iec/Pure 1/Chapter 08 Differentiation/Match the Derivative Graph'
+REVIEW = ROOT / 'Source Files/2iec/Pure 1/Chapter 08 Differentiation/Match the Derivative Graph'
 
 def coefficients(values):
     values = [Fraction(str(v)) for v in values]

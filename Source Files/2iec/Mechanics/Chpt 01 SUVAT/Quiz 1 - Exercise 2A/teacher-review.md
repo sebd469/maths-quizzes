@@ -10,8 +10,8 @@ Solutionbank, not the Solomon Pure worksheets. See
 
 Exactly 10 question cards, selected across the full 16-question Exercise 2A: **1, 3, 5, 7, 9, 10, 13, 14, 15, 16**. Multipart source questions remain single cards, with all requested parts included in the correct option.
 
-- Question PDF: `Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf`.
-- Solution PDF: `Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf`; source headings use `Exercise A` rather than `2A`.
+- Question PDF: `Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf`.
+- Solution PDF: `Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf`; source headings use `Exercise A` rather than `2A`.
 - The supplied filenames and existing chapter folder are retained. The textbook pages identify this material as Chapter 2, Kinematics of a particle moving in a straight line; no source file or folder has been renamed.
 - The question PDF is mostly scanned. Relevant pages have been visually inspected; the repeated question text in the solutions was checked against those scans.
 - Copyright in the solutions: © Pearson Education Ltd 2008. Permission to publish these Pearson mechanics questions and worked solutions publicly was separately confirmed by the user on 13 October 2026.
@@ -66,7 +66,7 @@ Use $v=u+at$ with $u=2$, $a=3$ and $t=6$.
 
 $$v=2+3(6)=20\,\mathrm{m\,s^{-1}}.$$
 
-Source: M1, Exercise 2A, Question 1; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 1 (Exercise A, Question 1).
+Source: M1, Exercise 2A, Question 1; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 1 (Exercise A, Question 1).
 
 ## 2A Q3
 
@@ -87,7 +87,7 @@ $$0=10+16a,\qquad a=-0.625\,\mathrm{m\,s^{-2}}.$$
 
 Deceleration is the positive magnitude: $0.625\,\mathrm{m\,s^{-2}}$.
 
-Source: M1, Exercise 2A, Question 3; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 3 (Exercise A, Question 3).
+Source: M1, Exercise 2A, Question 3; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 3 (Exercise A, Question 3).
 
 ## 2A Q5
 
@@ -108,7 +108,7 @@ $$360=\frac{u+28}{2}(15).$$
 
 Thus $u+28=48$, so the initial speed is $20\,\mathrm{m\,s^{-1}}$.
 
-Source: M1, Exercise 2A, Question 5; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 5 (Exercise A, Question 5).
+Source: M1, Exercise 2A, Question 5; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 5 (Exercise A, Question 5).
 
 ## 2A Q7
 
@@ -129,7 +129,7 @@ Worked solution:
 
 $$s=\frac{3+9}{2}(12)=72\,\mathrm{m}.$$
 
-Source: M1, Exercise 2A, Question 7; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 7 (Exercise A, Question 7).
+Source: M1, Exercise 2A, Question 7; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 7 (Exercise A, Question 7).
 
 ## 2A Q9
 
@@ -150,7 +150,7 @@ Take A to B as positive, so $a=-1.2\,\mathrm{m\,s^{-2}}$.
 
 (b) $$s=\frac{9.2+2}{2}(6)=33.6\,\mathrm{m}.$$
 
-Source: M1, Exercise 2A, Question 9; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 9 (Exercise A, Question 9).
+Source: M1, Exercise 2A, Question 9; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 9 (Exercise A, Question 9).
 
 ## 2A Q10
 
@@ -171,7 +171,7 @@ Convert first: $72\,\mathrm{km\,h^{-1}}=20\,\mathrm{m\,s^{-1}}$.
 
 (b) $$s=\frac{20+5}{2}(25)=312.5\,\mathrm{m}.$$
 
-Source: M1, Exercise 2A, Question 10; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 10 (Exercise A, Question 10).
+Source: M1, Exercise 2A, Question 10; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 9; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 10 (Exercise A, Question 10).
 
 ## 2A Q13
 
@@ -194,7 +194,7 @@ Worked solution:
 
 $$AC=\frac{2+11}{2}(36)=234\,\mathrm{m}.$$
 
-Source: M1, Exercise 2A, Question 13; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 10; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF pages 13–14 (Exercise A, Question 13).
+Source: M1, Exercise 2A, Question 13; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 10; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF pages 13–14 (Exercise A, Question 13).
 
 ## 2A Q14
 
@@ -221,7 +221,7 @@ $$BC=\frac{19+43}{2}(10)=310\,\mathrm{m}.$$
 
 Therefore $AC=120+310=430\,\mathrm{m}$.
 
-Source: M1, Exercise 2A, Question 14; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 10; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF pages 15–16 (Exercise A, Question 14).
+Source: M1, Exercise 2A, Question 14; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 10; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF pages 15–16 (Exercise A, Question 14).
 
 ## 2A Q15
 
@@ -244,7 +244,7 @@ The second stage has acceleration $-0.125\,\mathrm{m\,s^{-2}}$, so its duration 
 
 Its distance is $\frac{5+0}{2}(40)=100\,\mathrm{m}$. Total distance: $50+100=150\,\mathrm{m}$.
 
-Source: M1, Exercise 2A, Question 15; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 10; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF page 17 (Exercise A, Question 15).
+Source: M1, Exercise 2A, Question 15; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 10; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF page 17 (Exercise A, Question 15).
 
 ## 2A Q16
 
@@ -265,4 +265,4 @@ Worked solution:
 
 $$AB=\frac{20+30}{2}(20)=500\,\mathrm{m}.$$
 
-Source: M1, Exercise 2A, Question 16; Source Files/2iec/Mechanics Chapt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 10; Source Files/2iec/Mechanics Chapt 01 SUVAT/Solutions chapter 01.pdf, PDF pages 18–19 (Exercise A, Question 16).
+Source: M1, Exercise 2A, Question 16; Source Files/2iec/Mechanics/Chpt 01 SUVAT/M1 chapter 1 exercises.pdf, PDF page 10; Source Files/2iec/Mechanics/Chpt 01 SUVAT/Solutions chapter 01.pdf, PDF pages 18–19 (Exercise A, Question 16).

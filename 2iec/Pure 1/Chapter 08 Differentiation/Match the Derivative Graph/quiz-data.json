@@ -2,7 +2,7 @@
   "quiz": {
     "title": "Match the Derivative Graph",
     "course": "2IEC - Pure 1",
-    "topic": "Chapter 8 - Differentiation",
+    "topic": "Chapter 08 Differentiation",
     "instructions": "Match each blue original graph to one of the red derivative graphs A, B, C or D. Look for positive and negative gradients and horizontal tangents. Every graph has equal x and y unit scales. Dark grid lines mark 1 unit; light grid lines mark half a unit. The last two questions are extension.",
     "source_reference": "Original"
   },

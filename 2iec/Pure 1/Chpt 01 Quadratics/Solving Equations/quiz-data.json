@@ -1,9 +1,9 @@
 {
   "quiz": {
     "title": "Solving Equations",
-    "course": "2iec Maths — Pure Chapt 01 Quadratics",
-    "topic": "Pure Chapt 01 Quadratics",
-    "source_reference": "C1 Algebra, Worksheet E, Exercise 6(a)–(l). Questions: Source Files/2iec/Pure Chapt 01 Quadratics/C1 Algebra - Questions.pdf, PDF page 8. Worked answers: Source Files/2iec/Pure Chapt 01 Quadratics/C1 Algebra - Answers.pdf, PDF page 13 (Answers - Worksheet E, page 3). © Solomon Press.",
+    "course": "2IEC - Pure 1 - Chpt 01 Quadratics",
+    "topic": "Chpt 01 Quadratics",
+    "source_reference": "C1 Algebra, Worksheet E, Exercise 6(a)–(l). Questions: Source Files/2iec/Pure 1/Chpt 01 Quadratics/C1 Algebra - Questions.pdf, PDF page 8. Worked answers: Source Files/2iec/Pure 1/Chpt 01 Quadratics/C1 Algebra - Answers.pdf, PDF page 13 (Answers - Worksheet E, page 3). © Solomon Press.",
     "instructions": "Solve each equation over the real numbers. Choose the option containing every real solution. Exclude any value that makes a denominator in the original equation zero."
   },
   "questions": [
