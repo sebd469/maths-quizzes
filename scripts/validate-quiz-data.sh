@@ -20,6 +20,10 @@ fi
 
 if ! jq -e '
   def nonblank: type == "string" and length > 0;
+  def localdiagram:
+    type == "object" and
+    (.alt | nonblank) and
+    (.src | nonblank and test("^diagrams/[A-Za-z0-9_-]+[.]svg$"));
   (.quiz | type == "object") and
   (.quiz.title | nonblank) and
   (.quiz.course | nonblank) and
@@ -36,9 +40,13 @@ if ! jq -e '
     (.working | nonblank) and
     (.source_ref | nonblank) and
     ((has("diagram") | not) or
-      ((.diagram | type == "object") and
-       (.diagram.alt | nonblank) and
-       (.diagram.src | nonblank and test("^diagrams/[A-Za-z0-9_-]+[.]svg$")))) and
+      ((.diagram | localdiagram) and
+       ((.diagram | has("caption") | not) or (.diagram.caption | nonblank)) and
+       ((.diagram | has("title") | not) or (.diagram.title | nonblank)))) and
+    ((has("option_diagrams") | not) or
+      ((.option_diagrams | type == "array") and
+       (.option_diagrams | length) == (.options | length) and
+       all(.option_diagrams[]; localdiagram))) and
     (.options | type == "array" and length >= 2 and all(.[]; nonblank)) and
     (.answer | type == "number" and floor == .) and
     (.answer >= 0 and .answer < (.options | length))

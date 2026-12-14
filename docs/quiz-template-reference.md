@@ -71,10 +71,22 @@ Questions may also include an optional `diagram` object with `src` and `alt`.
 Use a local SVG at `diagrams/<descriptive-name>.svg` beside the quiz page, and
 write meaningful alternative text describing the given information and target.
 The shared template displays it responsively between the prompt and options,
-with a "Not drawn to scale" caption. Include only given values and unknown
+with a "Not drawn to scale" caption by default. A diagram may supply a
+non-empty `caption` and `title`. Use an accurate caption for coordinate graphs
+that are drawn to scale. Include only given values and unknown
 labels in question diagrams; never reveal the calculated answer. Keep diagram
 assets with the quiz release. The validator checks this optional data shape;
 inspect the actual SVG and its mathematical labels separately.
+
+For graphical multiple choice, supply an `option_diagrams` array with exactly
+one `{ "src": "diagrams/example.svg", "alt": "Meaningful graph description" }`
+object per option. Keep the text `options` for accessible names and feedback.
+The shared template makes each graph card selectable and retains keyboard
+radio-group behaviour. Graphs must preserve equal x and y unit lengths when
+requested; square SVG viewBoxes and responsive aspect ratios prevent stretching.
+Use the same window and grid settings for all choices within each question.
+Screen-reader descriptions must describe the visible graph without naming the
+correct option. Check graph clarity and narrow-screen layout in a browser.
 
 ## Source-to-release workflow
 

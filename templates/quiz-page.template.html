@@ -163,6 +163,35 @@
     .option:hover { background: #eef2ff; }
     .option input { margin-top: 4px; transform: scale(1.1); }
 
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+    .graph-quiz main { max-width: 980px; }
+    .graph-question-layout { display: grid; gap: 20px; margin: 18px 0; }
+    .graph-question-layout .question-diagram { width: 100%; max-width: 380px; margin: 0 auto; align-self: start; padding: 12px; border: 1px solid #bae6fd; border-radius: 12px; background: #f0f9ff; }
+    .graph-question-layout .question-diagram img { width: 100%; max-width: none; aspect-ratio: 1; }
+    .diagram-title { min-height: 26px; font-size: 16px; font-weight: bold; color: #075985; }
+    .graph-question-layout .question-diagram figcaption { font-size: 12px; line-height: 1.4; }
+    .graph-question-layout .options { grid-template-columns: 1fr; gap: 16px; margin: 0; min-width: 0; }
+    .graph-option { display: grid; grid-template-columns: 20px minmax(0, 1fr); align-content: start; gap: 4px 8px; padding: 12px; min-width: 0; }
+    .graph-option .option-label { min-height: 26px; font-size: 16px; }
+    .graph-option img { grid-column: 1 / -1; display: block; width: 100%; height: auto; aspect-ratio: 1; }
+    @media (min-width: 640px) {
+      .graph-question-layout .options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (min-width: 700px) {
+      .graph-quiz .question-card { padding: 16px; }
+      .graph-question-layout { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; max-width: 660px; margin: 12px auto; }
+      .graph-question-layout .question-diagram { grid-column: 1; max-width: none; padding: 8px; }
+      .graph-question-layout .question-diagram figcaption { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+      .graph-question-layout .options { grid-column: 2 / 4; gap: 12px; }
+      .graph-option { padding: 8px; }
+    }
+    @media (max-width: 480px) {
+      .graph-quiz header h1 { font-size: 27px; }
+      .graph-quiz main { padding: 16px 10px 40px; }
+      .graph-quiz .question-card { padding: 14px; }
+      .graph-quiz .question-header { align-items: flex-start; flex-wrap: wrap; }
+    }
+
     .option.correct-choice {
       border-color: #22c55e;
       background: #dcfce7;
@@ -286,6 +315,7 @@
 
   <script>
     const questions = @@QUESTIONS@@;
+    document.body.classList.toggle("graph-quiz", questions.some(question => question.option_diagrams));
 
     const quizContainer = document.getElementById("quizContainer");
     const scoreBox = document.getElementById("scoreBox");
@@ -325,9 +355,10 @@
         card.setAttribute("aria-labelledby", `question-heading-${index}`);
 
         const optionHTML = question.options.map((option, optionIndex) => `
-          <label class="option" id="option-${index}-${optionIndex}">
+          <label class="option${question.option_diagrams ? " graph-option" : ""}" id="option-${index}-${optionIndex}">
             <input type="radio" name="question-${index}" value="${optionIndex}">
-            <span><strong>${String.fromCharCode(65 + optionIndex)}.</strong> ${escapeHTML(option)}</span>
+            <span class="option-label"><strong>${String.fromCharCode(65 + optionIndex)}.</strong> ${question.option_diagrams ? `<span class="sr-only">${escapeHTML(option)}</span>` : escapeHTML(option)}</span>
+            ${question.option_diagrams ? `<img src="${escapeHTML(question.option_diagrams[optionIndex].src)}" alt="${escapeHTML(question.option_diagrams[optionIndex].alt)}" width="360" height="360" loading="lazy">` : ""}
           </label>
         `).join("");
 
@@ -337,13 +368,15 @@
             <span class="question-title">Choose the correct answer</span>
           </div>
           <div class="prompt">${escapeHTML(question.prompt)}</div>
-          ${question.diagram ? `<figure class="question-diagram"><img src="${escapeHTML(question.diagram.src)}" alt="${escapeHTML(question.diagram.alt)}" width="460" height="300"><figcaption>Not drawn to scale.</figcaption></figure>` : ""}
-          <div class="options">${optionHTML}</div>
+          <div class="${question.option_diagrams ? "graph-question-layout" : "question-content"}">
+            ${question.diagram ? `<figure class="question-diagram">${question.diagram.title ? `<div class="diagram-title">${escapeHTML(question.diagram.title)}</div>` : ""}<img src="${escapeHTML(question.diagram.src)}" alt="${escapeHTML(question.diagram.alt)}" width="${question.option_diagrams ? 360 : 460}" height="${question.option_diagrams ? 360 : 300}" loading="lazy"><figcaption>${escapeHTML(question.diagram.caption ?? "Not drawn to scale.")}</figcaption></figure>` : ""}
+            <div class="options" role="radiogroup" aria-labelledby="question-heading-${index}">${optionHTML}</div>
+          </div>
           <button class="check-button" id="check-${index}" type="button" onclick="checkQuestion(${index})" disabled>Check this question</button>
           <div class="feedback" id="feedback-${index}" aria-live="polite"></div>
           <div class="locked-working" id="locked-working-${index}">Worked solution locked - check this question first.</div>
           <details class="working-details" id="working-${index}" style="display: none;">
-            <summary>Show worked solution</summary>
+            <summary>${question.option_diagrams ? "Show why this graph matches" : "Show worked solution"}</summary>
             <div class="working-content" id="working-content-${index}"></div>
           </details>
         `;

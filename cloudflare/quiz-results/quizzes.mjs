@@ -24,6 +24,10 @@ export default {
     "title": "Solving Equations",
     "total": 12
   },
+  "/2iec/pure1/chapter 8/Match the Derivative Graph/index.html": {
+    "title": "Match the Derivative Graph",
+    "total": 20
+  },
   "/3iec/Assessment 1 Revision Quizzes/Quiz 1 - Sequences/index.html": {
     "title": "Quiz 1 - Sequences",
     "total": 15

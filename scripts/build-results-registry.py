@@ -20,7 +20,14 @@ for name in sorted(set(paths)):
     if not block:
         continue
     # Both JSON and legacy JS object keys occur in existing quiz arrays.
-    count = len(re.findall(r'^\s*(?:"title"|title)\s*:', block[1], re.M))
+    try:
+        questions = json.loads(block[1])
+    except json.JSONDecodeError:
+        # Older hand-authored pages use JavaScript object literals.
+        count = len(re.findall(r'^\s*(?:"title"|title)\s*:', block[1], re.M))
+    else:
+        # Nested diagram titles are labels, not additional questions.
+        count = len(questions)
     if not count:
         raise ValueError(f'Could not count questions in {name}')
     title = html.unescape(re.search(r'<h1[^>]*>(.*?)</h1>', text, re.S)[1])

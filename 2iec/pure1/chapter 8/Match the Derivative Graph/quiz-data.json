@@ -1,0 +1,1634 @@
+{
+  "quiz": {
+    "title": "Match the Derivative Graph",
+    "course": "2IEC - Pure 1",
+    "topic": "Chapter 8 - Differentiation",
+    "instructions": "Match each blue original graph to one of the red derivative graphs A, B, C or D. Look for positive and negative gradients and horizontal tangents. Every graph has equal x and y unit scales. Dark grid lines mark 1 unit; light grid lines mark half a unit. The last two questions are extension.",
+    "source_reference": "Original"
+  },
+  "questions": [
+    {
+      "id": "derivative-graph-01",
+      "section": "Straight lines",
+      "title": "Question 1",
+      "prompt": "The blue graph shows y = f(x). Which of A, B, C or D is the graph of its derivative?",
+      "options": [
+        "Graph A",
+        "Graph B",
+        "Graph C",
+        "Graph D"
+      ],
+      "answer": 2,
+      "solution": "Graph C.",
+      "working": "<p>The line has constant gradient +1, so its derivative is the horizontal line \\(y=1\\).</p><p>Algebraic check: \\(f(x)=x+2\\), so \\(f'(x)=1\\).</p>",
+      "source_ref": "Original",
+      "graph_spec": {
+        "original_coefficients": [
+          "2",
+          "1"
+        ],
+        "option_coefficients": [
+          [
+            "-1"
+          ],
+          [
+            "0"
+          ],
+          [
+            "1"
+          ],
+          [
+            "2"
+          ]
+        ],
+        "x_range": [
+          -4,
+          4
+        ],
+        "original_y_range": [
+          -4,
+          4
+        ],
+        "options_y_range": [
+          -4,
+          4
+        ],
+        "unit_aspect_ratio": 1,
+        "major_grid_step": 1,
+        "minor_grid_step": 0.5
+      },
+      "diagram": {
+        "src": "diagrams/q01-original.svg",
+        "alt": "Original graph for Question 1. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-4, -2), (-3, -1), (-2, 0), (-1, 1), (0, 2), (1, 3), (2, 4).",
+        "title": "Original graph",
+        "caption": "Equal x/y scales. Dark square = 1 unit; light square = half a unit."
+      },
+      "option_diagrams": [
+        {
+          "src": "diagrams/q01-a.svg",
+          "alt": "Option A for Question 1. Horizontal line at y=-1, on equal-scale axes from -4 to 4."
+        },
+        {
+          "src": "diagrams/q01-b.svg",
+          "alt": "Option B for Question 1. Horizontal line at y=0, on equal-scale axes from -4 to 4."
+        },
+        {
+          "src": "diagrams/q01-c.svg",
+          "alt": "Option C for Question 1. Horizontal line at y=1, on equal-scale axes from -4 to 4."
+        },
+        {
+          "src": "diagrams/q01-d.svg",
+          "alt": "Option D for Question 1. Horizontal line at y=2, on equal-scale axes from -4 to 4."
+        }
+      ]
+    },
+    {
+      "id": "derivative-graph-02",
+      "section": "Straight lines",
+      "title": "Question 2",
+      "prompt": "The blue graph shows y = f(x). Which of A, B, C or D is the graph of its derivative?",
+      "options": [
+        "Graph A",
+        "Graph B",
+        "Graph C",
+        "Graph D"
+      ],
+      "answer": 1,
+      "solution": "Graph B.",
+      "working": "<p>The line has constant gradient -1, so its derivative is the horizontal line \\(y=-1\\).</p><p>Algebraic check: \\(f(x)=-x+1\\), so \\(f'(x)=-1\\).</p>",
+      "source_ref": "Original",
+      "graph_spec": {
+        "original_coefficients": [
+          "1",
+          "-1"
+        ],
+        "option_coefficients": [
+          [
+            "0"
+          ],
+          [
+            "-1"
+          ],
+          [
+            "1"
+          ],
+          [
+            "2"
+          ]
+        ],
+        "x_range": [
+          -4,
+          4
+        ],
+        "original_y_range": [
+          -4,
+          4
+        ],
+        "options_y_range": [
+          -4,
+          4
+        ],
+        "unit_aspect_ratio": 1,
+        "major_grid_step": 1,
+        "minor_grid_step": 0.5
+      },
+      "diagram": {
+        "src": "diagrams/q02-original.svg",
+        "alt": "Original graph for Question 2. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-3, 4), (-2, 3), (-1, 2), (0, 1), (1, 0), (2, -1), (3, -2), (4, -3).",
+        "title": "Original graph",
+        "caption": "Equal x/y scales. Dark square = 1 unit; light square = half a unit."
+      },
+      "option_diagrams": [
+        {
+          "src": "diagrams/q02-a.svg",
+          "alt": "Option A for Question 2. Horizontal line at y=0, on equal-scale axes from -4 to 4."
+        },
+        {
+          "src": "diagrams/q02-b.svg",
+          "alt": "Option B for Question 2. Horizontal line at y=-1, on equal-scale axes from -4 to 4."
+        },
+        {
+          "src": "diagrams/q02-c.svg",
+          "alt": "Option C for Question 2. Horizontal line at y=1, on equal-scale axes from -4 to 4."
+        },
+        {
+          "src": "diagrams/q02-d.svg",
+          "alt": "Option D for Question 2. Horizontal line at y=2, on equal-scale axes from -4 to 4."
+        }
+      ]
+    },
+    {
+      "id": "derivative-graph-03",
+      "section": "Straight lines",
+      "title": "Question 3",
+      "prompt": "The blue graph shows y = f(x). Which of A, B, C or D is the graph of its derivative?",
+      "options": [
+        "Graph A",
+        "Graph B",
+        "Graph C",
+        "Graph D"
+      ],
+      "answer": 3,
+      "solution": "Graph D.",
+      "working": "<p>The line rises 2 units for every 1 unit across. The derivative is the horizontal line \\(y=2\\).</p><p>Algebraic check: \\(f(x)=2x-1\\), so \\(f'(x)=2\\).</p>",
+      "source_ref": "Original",
+      "graph_spec": {
+        "original_coefficients": [
+          "-1",
+          "2"
+        ],
+        "option_coefficients": [
+          [
+            "1"
+          ],
+          [
+            "-2"
+          ],
+          [
+            "0"
+          ],
+          [
+            "2"
+          ]
+        ],
+        "x_range": [
+          -4,
+          4
+        ],
+        "original_y_range": [
+          -4,
+          4
+        ],
+        "options_y_range": [
+          -4,
+          4
+        ],
+        "unit_aspect_ratio": 1,
+        "major_grid_step": 1,
+        "minor_grid_step": 0.5
+      },
+      "diagram": {
+        "src": "diagrams/q03-original.svg",
+        "alt": "Original graph for Question 3. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-1, -3), (0, -1), (1, 1), (2, 3).",
+        "title": "Original graph",
+        "caption": "Equal x/y scales. Dark square = 1 unit; light square = half a unit."
+      },
+      "option_diagrams": [
+        {
+          "src": "diagrams/q03-a.svg",
+          "alt": "Option A for Question 3. Horizontal line at y=1, on equal-scale axes from -4 to 4."
+        },
+        {
+          "src": "diagrams/q03-b.svg",
+          "alt": "Option B for Question 3. Horizontal line at y=-2, on equal-scale axes from -4 to 4."
+        },
+        {
+          "src": "diagrams/q03-c.svg",
+          "alt": "Option C for Question 3. Horizontal line at y=0, on equal-scale axes from -4 to 4."
+        },
+        {
+          "src": "diagrams/q03-d.svg",
+          "alt": "Option D for Question 3. Horizontal line at y=2, on equal-scale axes from -4 to 4."
+        }
+      ]
+    },
+    {
+      "id": "derivative-graph-04",
+      "section": "Straight lines",
+      "title": "Question 4",
+      "prompt": "The blue graph shows y = f(x). Which of A, B, C or D is the graph of its derivative?",
+      "options": [
+        "Graph A",
+        "Graph B",
+        "Graph C",
+        "Graph D"
+      ],
+      "answer": 0,
+      "solution": "Graph A.",
+      "working": "<p>A horizontal original graph has zero gradient everywhere. Its derivative is the x-axis.</p><p>Algebraic check: \\(f(x)=3\\), so \\(f'(x)=0\\).</p>",
+      "source_ref": "Original",
+      "graph_spec": {
+        "original_coefficients": [
+          "3"
+        ],
+        "option_coefficients": [
+          [
+            "0"
+          ],
+          [
+            "3"
+          ],
+          [
+            "-1"
+          ],
+          [
+            "1"
+          ]
+        ],
+        "x_range": [
+          -4,
+          4
+        ],
+        "original_y_range": [
+          -4,
+          4
+        ],
+        "options_y_range": [
+          -4,
+          4
+        ],
+        "unit_aspect_ratio": 1,
+        "major_grid_step": 1,
+        "minor_grid_step": 0.5
+      },
+      "diagram": {
+        "src": "diagrams/q04-original.svg",
+        "alt": "Original graph for Question 4. Horizontal line at y=3, on equal-scale axes from -4 to 4.",
+        "title": "Original graph",
+        "caption": "Equal x/y scales. Dark square = 1 unit; light square = half a unit."
+      },
+      "option_diagrams": [
+        {
+          "src": "diagrams/q04-a.svg",
+          "alt": "Option A for Question 4. Horizontal line at y=0, on equal-scale axes from -4 to 4."
+        },
+        {
+          "src": "diagrams/q04-b.svg",
+          "alt": "Option B for Question 4. Horizontal line at y=3, on equal-scale axes from -4 to 4."
+        },
+        {
+          "src": "diagrams/q04-c.svg",
+          "alt": "Option C for Question 4. Horizontal line at y=-1, on equal-scale axes from -4 to 4."
+        },
+        {
+          "src": "diagrams/q04-d.svg",
+          "alt": "Option D for Question 4. Horizontal line at y=1, on equal-scale axes from -4 to 4."
+        }
+      ]
+    },
+    {
+      "id": "derivative-graph-05",
+      "section": "Quadratics",
+      "title": "Question 5",
+      "prompt": "The blue graph shows y = f(x). Which of A, B, C or D is the graph of its derivative?",
+      "options": [
+        "Graph A",
+        "Graph B",
+        "Graph C",
+        "Graph D"
+      ],
+      "answer": 1,
+      "solution": "Graph B.",
+      "working": "<p>The gradients change from negative to zero at \\(x=0\\), then positive. The derivative is the rising line \\(y=2x\\).</p><p>Algebraic check: \\(f(x)=x^{2}\\), so \\(f'(x)=2x\\).</p>",
+      "source_ref": "Original",
+      "graph_spec": {
+        "original_coefficients": [
+          "0",
+          "0",
+          "1"
+        ],
+        "option_coefficients": [
+          [
+            "0",
+            "-2"
+          ],
+          [
+            "0",
+            "2"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "2"
+          ]
+        ],
+        "x_range": [
+          -4,
+          4
+        ],
+        "original_y_range": [
+          -4,
+          4
+        ],
+        "options_y_range": [
+          -4,
+          4
+        ],
+        "unit_aspect_ratio": 1,
+        "major_grid_step": 1,
+        "minor_grid_step": 0.5
+      },
+      "diagram": {
+        "src": "diagrams/q05-original.svg",
+        "alt": "Original graph for Question 5. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, 4), (-1, 1), (0, 0), (1, 1), (2, 4).",
+        "title": "Original graph",
+        "caption": "Equal x/y scales. Dark square = 1 unit; light square = half a unit."
+      },
+      "option_diagrams": [
+        {
+          "src": "diagrams/q05-a.svg",
+          "alt": "Option A for Question 5. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-2, 4), (-1, 2), (0, 0), (1, -2), (2, -4)."
+        },
+        {
+          "src": "diagrams/q05-b.svg",
+          "alt": "Option B for Question 5. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-2, -4), (-1, -2), (0, 0), (1, 2), (2, 4)."
+        },
+        {
+          "src": "diagrams/q05-c.svg",
+          "alt": "Option C for Question 5. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, 4), (-1, 1), (0, 0), (1, 1), (2, 4)."
+        },
+        {
+          "src": "diagrams/q05-d.svg",
+          "alt": "Option D for Question 5. Horizontal line at y=2, on equal-scale axes from -4 to 4."
+        }
+      ]
+    },
+    {
+      "id": "derivative-graph-06",
+      "section": "Quadratics",
+      "title": "Question 6",
+      "prompt": "The blue graph shows y = f(x). Which of A, B, C or D is the graph of its derivative?",
+      "options": [
+        "Graph A",
+        "Graph B",
+        "Graph C",
+        "Graph D"
+      ],
+      "answer": 0,
+      "solution": "Graph A.",
+      "working": "<p>The gradients change from positive to zero at \\(x=0\\), then negative. The derivative is the falling line \\(y=-2x\\).</p><p>Algebraic check: \\(f(x)=-x^{2}+2\\), so \\(f'(x)=-2x\\).</p>",
+      "source_ref": "Original",
+      "graph_spec": {
+        "original_coefficients": [
+          "2",
+          "0",
+          "-1"
+        ],
+        "option_coefficients": [
+          [
+            "0",
+            "-2"
+          ],
+          [
+            "0",
+            "2"
+          ],
+          [
+            "-2"
+          ],
+          [
+            "0",
+            "0",
+            "-1"
+          ]
+        ],
+        "x_range": [
+          -4,
+          4
+        ],
+        "original_y_range": [
+          -4,
+          4
+        ],
+        "options_y_range": [
+          -4,
+          4
+        ],
+        "unit_aspect_ratio": 1,
+        "major_grid_step": 1,
+        "minor_grid_step": 0.5
+      },
+      "diagram": {
+        "src": "diagrams/q06-original.svg",
+        "alt": "Original graph for Question 6. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, -2), (-1, 1), (0, 2), (1, 1), (2, -2).",
+        "title": "Original graph",
+        "caption": "Equal x/y scales. Dark square = 1 unit; light square = half a unit."
+      },
+      "option_diagrams": [
+        {
+          "src": "diagrams/q06-a.svg",
+          "alt": "Option A for Question 6. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-2, 4), (-1, 2), (0, 0), (1, -2), (2, -4)."
+        },
+        {
+          "src": "diagrams/q06-b.svg",
+          "alt": "Option B for Question 6. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-2, -4), (-1, -2), (0, 0), (1, 2), (2, 4)."
+        },
+        {
+          "src": "diagrams/q06-c.svg",
+          "alt": "Option C for Question 6. Horizontal line at y=-2, on equal-scale axes from -4 to 4."
+        },
+        {
+          "src": "diagrams/q06-d.svg",
+          "alt": "Option D for Question 6. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, -4), (-1, -1), (0, 0), (1, -1), (2, -4)."
+        }
+      ]
+    },
+    {
+      "id": "derivative-graph-07",
+      "section": "Quadratics",
+      "title": "Question 7",
+      "prompt": "The blue graph shows y = f(x). Which of A, B, C or D is the graph of its derivative?",
+      "options": [
+        "Graph A",
+        "Graph B",
+        "Graph C",
+        "Graph D"
+      ],
+      "answer": 3,
+      "solution": "Graph D.",
+      "working": "<p>The minimum is at \\(x=1\\). The derivative is a rising line that crosses the x-axis at \\(x=1\\): \\(y=2x-2\\).</p><p>Algebraic check: \\(f(x)=x^{2}-2x+1\\), so \\(f'(x)=2x-2\\).</p>",
+      "source_ref": "Original",
+      "graph_spec": {
+        "original_coefficients": [
+          "1",
+          "-2",
+          "1"
+        ],
+        "option_coefficients": [
+          [
+            "2",
+            "2"
+          ],
+          [
+            "0",
+            "2"
+          ],
+          [
+            "2",
+            "-2"
+          ],
+          [
+            "-2",
+            "2"
+          ]
+        ],
+        "x_range": [
+          -4,
+          4
+        ],
+        "original_y_range": [
+          -4,
+          4
+        ],
+        "options_y_range": [
+          -4,
+          4
+        ],
+        "unit_aspect_ratio": 1,
+        "major_grid_step": 1,
+        "minor_grid_step": 0.5
+      },
+      "diagram": {
+        "src": "diagrams/q07-original.svg",
+        "alt": "Original graph for Question 7. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-1, 4), (0, 1), (1, 0), (2, 1), (3, 4).",
+        "title": "Original graph",
+        "caption": "Equal x/y scales. Dark square = 1 unit; light square = half a unit."
+      },
+      "option_diagrams": [
+        {
+          "src": "diagrams/q07-a.svg",
+          "alt": "Option A for Question 7. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-3, -4), (-2, -2), (-1, 0), (0, 2), (1, 4)."
+        },
+        {
+          "src": "diagrams/q07-b.svg",
+          "alt": "Option B for Question 7. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-2, -4), (-1, -2), (0, 0), (1, 2), (2, 4)."
+        },
+        {
+          "src": "diagrams/q07-c.svg",
+          "alt": "Option C for Question 7. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-1, 4), (0, 2), (1, 0), (2, -2), (3, -4)."
+        },
+        {
+          "src": "diagrams/q07-d.svg",
+          "alt": "Option D for Question 7. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-1, -4), (0, -2), (1, 0), (2, 2), (3, 4)."
+        }
+      ]
+    },
+    {
+      "id": "derivative-graph-08",
+      "section": "Quadratics",
+      "title": "Question 8",
+      "prompt": "The blue graph shows y = f(x). Which of A, B, C or D is the graph of its derivative?",
+      "options": [
+        "Graph A",
+        "Graph B",
+        "Graph C",
+        "Graph D"
+      ],
+      "answer": 2,
+      "solution": "Graph C.",
+      "working": "<p>The minimum is at \\(x=-1\\). The derivative is a rising line with zero at \\(x=-1\\): \\(y=2x+2\\).</p><p>Algebraic check: \\(f(x)=x^{2}+2x-1\\), so \\(f'(x)=2x+2\\).</p>",
+      "source_ref": "Original",
+      "graph_spec": {
+        "original_coefficients": [
+          "-1",
+          "2",
+          "1"
+        ],
+        "option_coefficients": [
+          [
+            "-2",
+            "2"
+          ],
+          [
+            "-2",
+            "-2"
+          ],
+          [
+            "2",
+            "2"
+          ],
+          [
+            "0",
+            "2"
+          ]
+        ],
+        "x_range": [
+          -4,
+          4
+        ],
+        "original_y_range": [
+          -4,
+          4
+        ],
+        "options_y_range": [
+          -4,
+          4
+        ],
+        "unit_aspect_ratio": 1,
+        "major_grid_step": 1,
+        "minor_grid_step": 0.5
+      },
+      "diagram": {
+        "src": "diagrams/q08-original.svg",
+        "alt": "Original graph for Question 8. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-3, 2), (-2, -1), (-1, -2), (0, -1), (1, 2).",
+        "title": "Original graph",
+        "caption": "Equal x/y scales. Dark square = 1 unit; light square = half a unit."
+      },
+      "option_diagrams": [
+        {
+          "src": "diagrams/q08-a.svg",
+          "alt": "Option A for Question 8. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-1, -4), (0, -2), (1, 0), (2, 2), (3, 4)."
+        },
+        {
+          "src": "diagrams/q08-b.svg",
+          "alt": "Option B for Question 8. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-3, 4), (-2, 2), (-1, 0), (0, -2), (1, -4)."
+        },
+        {
+          "src": "diagrams/q08-c.svg",
+          "alt": "Option C for Question 8. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-3, -4), (-2, -2), (-1, 0), (0, 2), (1, 4)."
+        },
+        {
+          "src": "diagrams/q08-d.svg",
+          "alt": "Option D for Question 8. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-2, -4), (-1, -2), (0, 0), (1, 2), (2, 4)."
+        }
+      ]
+    },
+    {
+      "id": "derivative-graph-09",
+      "section": "Quadratics",
+      "title": "Question 9",
+      "prompt": "The blue graph shows y = f(x). Which of A, B, C or D is the graph of its derivative?",
+      "options": [
+        "Graph A",
+        "Graph B",
+        "Graph C",
+        "Graph D"
+      ],
+      "answer": 0,
+      "solution": "Graph A.",
+      "working": "<p>The minimum is at \\(x=0\\) and the curve is steeper than \\(y=x^2\\). The derivative is \\(y=4x\\).</p><p>Algebraic check: \\(f(x)=2x^{2}-2\\), so \\(f'(x)=4x\\).</p>",
+      "source_ref": "Original",
+      "graph_spec": {
+        "original_coefficients": [
+          "-2",
+          "0",
+          "2"
+        ],
+        "option_coefficients": [
+          [
+            "0",
+            "4"
+          ],
+          [
+            "0",
+            "2"
+          ],
+          [
+            "0",
+            "-4"
+          ],
+          [
+            "4"
+          ]
+        ],
+        "x_range": [
+          -4,
+          4
+        ],
+        "original_y_range": [
+          -4,
+          4
+        ],
+        "options_y_range": [
+          -4,
+          4
+        ],
+        "unit_aspect_ratio": 1,
+        "major_grid_step": 1,
+        "minor_grid_step": 0.5
+      },
+      "diagram": {
+        "src": "diagrams/q09-original.svg",
+        "alt": "Original graph for Question 9. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-1, 0), (0, -2), (1, 0).",
+        "title": "Original graph",
+        "caption": "Equal x/y scales. Dark square = 1 unit; light square = half a unit."
+      },
+      "option_diagrams": [
+        {
+          "src": "diagrams/q09-a.svg",
+          "alt": "Option A for Question 9. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-1, -4), (0, 0), (1, 4)."
+        },
+        {
+          "src": "diagrams/q09-b.svg",
+          "alt": "Option B for Question 9. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-2, -4), (-1, -2), (0, 0), (1, 2), (2, 4)."
+        },
+        {
+          "src": "diagrams/q09-c.svg",
+          "alt": "Option C for Question 9. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-1, 4), (0, 0), (1, -4)."
+        },
+        {
+          "src": "diagrams/q09-d.svg",
+          "alt": "Option D for Question 9. Horizontal line at y=4, on equal-scale axes from -4 to 4."
+        }
+      ]
+    },
+    {
+      "id": "derivative-graph-10",
+      "section": "Quadratics",
+      "title": "Question 10",
+      "prompt": "The blue graph shows y = f(x). Which of A, B, C or D is the graph of its derivative?",
+      "options": [
+        "Graph A",
+        "Graph B",
+        "Graph C",
+        "Graph D"
+      ],
+      "answer": 3,
+      "solution": "Graph D.",
+      "working": "<p>The maximum is at \\(x=0\\). The derivative is a falling line through the origin; at \\(x=2\\) the gradient is -2, so \\(y=-x\\).</p><p>Algebraic check: \\(f(x)=-\\frac{1}{2}x^{2}+2\\), so \\(f'(x)=-x\\).</p>",
+      "source_ref": "Original",
+      "graph_spec": {
+        "original_coefficients": [
+          "2",
+          "0",
+          "-1/2"
+        ],
+        "option_coefficients": [
+          [
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "-2"
+          ],
+          [
+            "-1"
+          ],
+          [
+            "0",
+            "-1"
+          ]
+        ],
+        "x_range": [
+          -4,
+          4
+        ],
+        "original_y_range": [
+          -4,
+          4
+        ],
+        "options_y_range": [
+          -4,
+          4
+        ],
+        "unit_aspect_ratio": 1,
+        "major_grid_step": 1,
+        "minor_grid_step": 0.5
+      },
+      "diagram": {
+        "src": "diagrams/q10-original.svg",
+        "alt": "Original graph for Question 10. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-3, -2.5), (-2, 0), (-1, 1.5), (0, 2), (1, 1.5), (2, 0), (3, -2.5).",
+        "title": "Original graph",
+        "caption": "Equal x/y scales. Dark square = 1 unit; light square = half a unit."
+      },
+      "option_diagrams": [
+        {
+          "src": "diagrams/q10-a.svg",
+          "alt": "Option A for Question 10. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-4, -4), (-3, -3), (-2, -2), (-1, -1), (0, 0), (1, 1), (2, 2), (3, 3), (4, 4)."
+        },
+        {
+          "src": "diagrams/q10-b.svg",
+          "alt": "Option B for Question 10. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-2, 4), (-1, 2), (0, 0), (1, -2), (2, -4)."
+        },
+        {
+          "src": "diagrams/q10-c.svg",
+          "alt": "Option C for Question 10. Horizontal line at y=-1, on equal-scale axes from -4 to 4."
+        },
+        {
+          "src": "diagrams/q10-d.svg",
+          "alt": "Option D for Question 10. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-4, 4), (-3, 3), (-2, 2), (-1, 1), (0, 0), (1, -1), (2, -2), (3, -3), (4, -4)."
+        }
+      ]
+    },
+    {
+      "id": "derivative-graph-11",
+      "section": "Quadratics",
+      "title": "Question 11",
+      "prompt": "The blue graph shows y = f(x). Which of A, B, C or D is the graph of its derivative?",
+      "options": [
+        "Graph A",
+        "Graph B",
+        "Graph C",
+        "Graph D"
+      ],
+      "answer": 1,
+      "solution": "Graph B.",
+      "working": "<p>The maximum is at \\(x=1\\). The derivative is a falling line that is zero at \\(x=1\\): \\(y=-2x+2\\).</p><p>Algebraic check: \\(f(x)=-x^{2}+2x+2\\), so \\(f'(x)=-2x+2\\).</p>",
+      "source_ref": "Original",
+      "graph_spec": {
+        "original_coefficients": [
+          "2",
+          "2",
+          "-1"
+        ],
+        "option_coefficients": [
+          [
+            "-2",
+            "2"
+          ],
+          [
+            "2",
+            "-2"
+          ],
+          [
+            "0",
+            "-2"
+          ],
+          [
+            "-2",
+            "-2"
+          ]
+        ],
+        "x_range": [
+          -4,
+          4
+        ],
+        "original_y_range": [
+          -4,
+          4
+        ],
+        "options_y_range": [
+          -4,
+          4
+        ],
+        "unit_aspect_ratio": 1,
+        "major_grid_step": 1,
+        "minor_grid_step": 0.5
+      },
+      "diagram": {
+        "src": "diagrams/q11-original.svg",
+        "alt": "Original graph for Question 11. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-1, -1), (0, 2), (1, 3), (2, 2), (3, -1).",
+        "title": "Original graph",
+        "caption": "Equal x/y scales. Dark square = 1 unit; light square = half a unit."
+      },
+      "option_diagrams": [
+        {
+          "src": "diagrams/q11-a.svg",
+          "alt": "Option A for Question 11. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-1, -4), (0, -2), (1, 0), (2, 2), (3, 4)."
+        },
+        {
+          "src": "diagrams/q11-b.svg",
+          "alt": "Option B for Question 11. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-1, 4), (0, 2), (1, 0), (2, -2), (3, -4)."
+        },
+        {
+          "src": "diagrams/q11-c.svg",
+          "alt": "Option C for Question 11. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-2, 4), (-1, 2), (0, 0), (1, -2), (2, -4)."
+        },
+        {
+          "src": "diagrams/q11-d.svg",
+          "alt": "Option D for Question 11. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-3, 4), (-2, 2), (-1, 0), (0, -2), (1, -4)."
+        }
+      ]
+    },
+    {
+      "id": "derivative-graph-12",
+      "section": "Quadratics",
+      "title": "Question 12",
+      "prompt": "The blue graph shows y = f(x). Which of A, B, C or D is the graph of its derivative?",
+      "options": [
+        "Graph A",
+        "Graph B",
+        "Graph C",
+        "Graph D"
+      ],
+      "answer": 2,
+      "solution": "Graph C.",
+      "working": "<p>The minimum is at \\(x=-2\\). The derivative is a rising line that crosses the x-axis at \\(x=-2\\): \\(y=2x+4\\).</p><p>Algebraic check: \\(f(x)=x^{2}+4x+1\\), so \\(f'(x)=2x+4\\).</p>",
+      "source_ref": "Original",
+      "graph_spec": {
+        "original_coefficients": [
+          "1",
+          "4",
+          "1"
+        ],
+        "option_coefficients": [
+          [
+            "0",
+            "2"
+          ],
+          [
+            "-4",
+            "2"
+          ],
+          [
+            "4",
+            "2"
+          ],
+          [
+            "-4",
+            "-2"
+          ]
+        ],
+        "x_range": [
+          -4,
+          4
+        ],
+        "original_y_range": [
+          -4,
+          4
+        ],
+        "options_y_range": [
+          -4,
+          4
+        ],
+        "unit_aspect_ratio": 1,
+        "major_grid_step": 1,
+        "minor_grid_step": 0.5
+      },
+      "diagram": {
+        "src": "diagrams/q12-original.svg",
+        "alt": "Original graph for Question 12. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-4, 1), (-3, -2), (-2, -3), (-1, -2), (0, 1).",
+        "title": "Original graph",
+        "caption": "Equal x/y scales. Dark square = 1 unit; light square = half a unit."
+      },
+      "option_diagrams": [
+        {
+          "src": "diagrams/q12-a.svg",
+          "alt": "Option A for Question 12. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-2, -4), (-1, -2), (0, 0), (1, 2), (2, 4)."
+        },
+        {
+          "src": "diagrams/q12-b.svg",
+          "alt": "Option B for Question 12. Straight line on equal-scale axes from -4 to 4. Visible reference points: (0, -4), (1, -2), (2, 0), (3, 2), (4, 4)."
+        },
+        {
+          "src": "diagrams/q12-c.svg",
+          "alt": "Option C for Question 12. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-4, -4), (-3, -2), (-2, 0), (-1, 2), (0, 4)."
+        },
+        {
+          "src": "diagrams/q12-d.svg",
+          "alt": "Option D for Question 12. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-4, 4), (-3, 2), (-2, 0), (-1, -2), (0, -4)."
+        }
+      ]
+    },
+    {
+      "id": "derivative-graph-13",
+      "section": "Cubics",
+      "title": "Question 13",
+      "prompt": "The blue graph shows y = f(x). Which of A, B, C or D is the graph of its derivative?",
+      "options": [
+        "Graph A",
+        "Graph B",
+        "Graph C",
+        "Graph D"
+      ],
+      "answer": 3,
+      "solution": "Graph D.",
+      "working": "<p>The graph rises on both sides of a horizontal tangent at \\(x=0\\). The derivative is non-negative and touches the x-axis at 0: \\(y=x^2\\).</p><p>Algebraic check: \\(f(x)=\\frac{1}{3}x^{3}\\), so \\(f'(x)=x^{2}\\).</p>",
+      "source_ref": "Original",
+      "graph_spec": {
+        "original_coefficients": [
+          "0",
+          "0",
+          "0",
+          "1/3"
+        ],
+        "option_coefficients": [
+          [
+            "0",
+            "0",
+            "-1"
+          ],
+          [
+            "0",
+            "1"
+          ],
+          [
+            "1",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        "x_range": [
+          -4,
+          4
+        ],
+        "original_y_range": [
+          -4,
+          4
+        ],
+        "options_y_range": [
+          -4,
+          4
+        ],
+        "unit_aspect_ratio": 1,
+        "major_grid_step": 1,
+        "minor_grid_step": 0.5
+      },
+      "diagram": {
+        "src": "diagrams/q13-original.svg",
+        "alt": "Original graph for Question 13. Cubic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, -2.67), (-1, -0.33), (0, 0), (1, 0.33), (2, 2.67).",
+        "title": "Original graph",
+        "caption": "Equal x/y scales. Dark square = 1 unit; light square = half a unit."
+      },
+      "option_diagrams": [
+        {
+          "src": "diagrams/q13-a.svg",
+          "alt": "Option A for Question 13. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, -4), (-1, -1), (0, 0), (1, -1), (2, -4)."
+        },
+        {
+          "src": "diagrams/q13-b.svg",
+          "alt": "Option B for Question 13. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-4, -4), (-3, -3), (-2, -2), (-1, -1), (0, 0), (1, 1), (2, 2), (3, 3), (4, 4)."
+        },
+        {
+          "src": "diagrams/q13-c.svg",
+          "alt": "Option C for Question 13. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-1, 2), (0, 1), (1, 2)."
+        },
+        {
+          "src": "diagrams/q13-d.svg",
+          "alt": "Option D for Question 13. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, 4), (-1, 1), (0, 0), (1, 1), (2, 4)."
+        }
+      ]
+    },
+    {
+      "id": "derivative-graph-14",
+      "section": "Cubics",
+      "title": "Question 14",
+      "prompt": "The blue graph shows y = f(x). Which of A, B, C or D is the graph of its derivative?",
+      "options": [
+        "Graph A",
+        "Graph B",
+        "Graph C",
+        "Graph D"
+      ],
+      "answer": 0,
+      "solution": "Graph A.",
+      "working": "<p>The graph falls on both sides of a horizontal tangent at \\(x=0\\). The derivative is non-positive and touches the x-axis at 0: \\(y=-x^2\\).</p><p>Algebraic check: \\(f(x)=-\\frac{1}{3}x^{3}\\), so \\(f'(x)=-x^{2}\\).</p>",
+      "source_ref": "Original",
+      "graph_spec": {
+        "original_coefficients": [
+          "0",
+          "0",
+          "0",
+          "-1/3"
+        ],
+        "option_coefficients": [
+          [
+            "0",
+            "0",
+            "-1"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "-1"
+          ],
+          [
+            "1",
+            "0",
+            "-1"
+          ]
+        ],
+        "x_range": [
+          -4,
+          4
+        ],
+        "original_y_range": [
+          -4,
+          4
+        ],
+        "options_y_range": [
+          -4,
+          4
+        ],
+        "unit_aspect_ratio": 1,
+        "major_grid_step": 1,
+        "minor_grid_step": 0.5
+      },
+      "diagram": {
+        "src": "diagrams/q14-original.svg",
+        "alt": "Original graph for Question 14. Cubic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, 2.67), (-1, 0.33), (0, 0), (1, -0.33), (2, -2.67).",
+        "title": "Original graph",
+        "caption": "Equal x/y scales. Dark square = 1 unit; light square = half a unit."
+      },
+      "option_diagrams": [
+        {
+          "src": "diagrams/q14-a.svg",
+          "alt": "Option A for Question 14. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, -4), (-1, -1), (0, 0), (1, -1), (2, -4)."
+        },
+        {
+          "src": "diagrams/q14-b.svg",
+          "alt": "Option B for Question 14. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, 4), (-1, 1), (0, 0), (1, 1), (2, 4)."
+        },
+        {
+          "src": "diagrams/q14-c.svg",
+          "alt": "Option C for Question 14. Straight line on equal-scale axes from -4 to 4. Visible reference points: (-4, 4), (-3, 3), (-2, 2), (-1, 1), (0, 0), (1, -1), (2, -2), (3, -3), (4, -4)."
+        },
+        {
+          "src": "diagrams/q14-d.svg",
+          "alt": "Option D for Question 14. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, -3), (-1, 0), (0, 1), (1, 0), (2, -3)."
+        }
+      ]
+    },
+    {
+      "id": "derivative-graph-15",
+      "section": "Cubics",
+      "title": "Question 15",
+      "prompt": "The blue graph shows y = f(x). Which of A, B, C or D is the graph of its derivative?",
+      "options": [
+        "Graph A",
+        "Graph B",
+        "Graph C",
+        "Graph D"
+      ],
+      "answer": 1,
+      "solution": "Graph B.",
+      "working": "<p>The curve is stationary at \\(x=-1\\) and \\(x=1\\). It rises, then falls, then rises, so its derivative is \\(y=x^2-1\\).</p><p>Algebraic check: \\(f(x)=\\frac{1}{3}x^{3}-x\\), so \\(f'(x)=x^{2}-1\\).</p>",
+      "source_ref": "Original",
+      "graph_spec": {
+        "original_coefficients": [
+          "0",
+          "-1",
+          "0",
+          "1/3"
+        ],
+        "option_coefficients": [
+          [
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "-1",
+            "0",
+            "1"
+          ],
+          [
+            "1",
+            "0",
+            "-1"
+          ],
+          [
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "x_range": [
+          -4,
+          4
+        ],
+        "original_y_range": [
+          -4,
+          4
+        ],
+        "options_y_range": [
+          -4,
+          4
+        ],
+        "unit_aspect_ratio": 1,
+        "major_grid_step": 1,
+        "minor_grid_step": 0.5
+      },
+      "diagram": {
+        "src": "diagrams/q15-original.svg",
+        "alt": "Original graph for Question 15. Cubic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, -0.67), (-1, 0.67), (0, 0), (1, -0.67), (2, 0.67).",
+        "title": "Original graph",
+        "caption": "Equal x/y scales. Dark square = 1 unit; light square = half a unit."
+      },
+      "option_diagrams": [
+        {
+          "src": "diagrams/q15-a.svg",
+          "alt": "Option A for Question 15. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, 4), (-1, 1), (0, 0), (1, 1), (2, 4)."
+        },
+        {
+          "src": "diagrams/q15-b.svg",
+          "alt": "Option B for Question 15. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, 3), (-1, 0), (0, -1), (1, 0), (2, 3)."
+        },
+        {
+          "src": "diagrams/q15-c.svg",
+          "alt": "Option C for Question 15. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, -3), (-1, 0), (0, 1), (1, 0), (2, -3)."
+        },
+        {
+          "src": "diagrams/q15-d.svg",
+          "alt": "Option D for Question 15. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-1, 2), (0, 1), (1, 2)."
+        }
+      ]
+    },
+    {
+      "id": "derivative-graph-16",
+      "section": "Cubics",
+      "title": "Question 16",
+      "prompt": "The blue graph shows y = f(x). Which of A, B, C or D is the graph of its derivative?",
+      "options": [
+        "Graph A",
+        "Graph B",
+        "Graph C",
+        "Graph D"
+      ],
+      "answer": 2,
+      "solution": "Graph C.",
+      "working": "<p>The curve falls, then rises between \\(x=-1\\) and \\(x=1\\), then falls. Its derivative is the downward parabola \\(y=1-x^2\\).</p><p>Algebraic check: \\(f(x)=-\\frac{1}{3}x^{3}+x\\), so \\(f'(x)=-x^{2}+1\\).</p>",
+      "source_ref": "Original",
+      "graph_spec": {
+        "original_coefficients": [
+          "0",
+          "1",
+          "0",
+          "-1/3"
+        ],
+        "option_coefficients": [
+          [
+            "-1",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "-1"
+          ],
+          [
+            "1",
+            "0",
+            "-1"
+          ],
+          [
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "x_range": [
+          -4,
+          4
+        ],
+        "original_y_range": [
+          -4,
+          4
+        ],
+        "options_y_range": [
+          -4,
+          4
+        ],
+        "unit_aspect_ratio": 1,
+        "major_grid_step": 1,
+        "minor_grid_step": 0.5
+      },
+      "diagram": {
+        "src": "diagrams/q16-original.svg",
+        "alt": "Original graph for Question 16. Cubic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, 0.67), (-1, -0.67), (0, 0), (1, 0.67), (2, -0.67).",
+        "title": "Original graph",
+        "caption": "Equal x/y scales. Dark square = 1 unit; light square = half a unit."
+      },
+      "option_diagrams": [
+        {
+          "src": "diagrams/q16-a.svg",
+          "alt": "Option A for Question 16. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, 3), (-1, 0), (0, -1), (1, 0), (2, 3)."
+        },
+        {
+          "src": "diagrams/q16-b.svg",
+          "alt": "Option B for Question 16. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, -4), (-1, -1), (0, 0), (1, -1), (2, -4)."
+        },
+        {
+          "src": "diagrams/q16-c.svg",
+          "alt": "Option C for Question 16. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, -3), (-1, 0), (0, 1), (1, 0), (2, -3)."
+        },
+        {
+          "src": "diagrams/q16-d.svg",
+          "alt": "Option D for Question 16. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-1, 2), (0, 1), (1, 2)."
+        }
+      ]
+    },
+    {
+      "id": "derivative-graph-17",
+      "section": "Cubics",
+      "title": "Question 17",
+      "prompt": "The blue graph shows y = f(x). Which of A, B, C or D is the graph of its derivative?",
+      "options": [
+        "Graph A",
+        "Graph B",
+        "Graph C",
+        "Graph D"
+      ],
+      "answer": 1,
+      "solution": "Graph B.",
+      "working": "<p>The graph rises on both sides of a horizontal tangent at \\(x=1\\). The derivative touches, rather than crosses, the x-axis at \\(x=1\\): \\(y=(x-1)^2\\).</p><p>Algebraic check: \\(f(x)=\\frac{1}{3}x^{3}-x^{2}+x-\\frac{1}{3}\\), so \\(f'(x)=x^{2}-2x+1\\).</p>",
+      "source_ref": "Original",
+      "graph_spec": {
+        "original_coefficients": [
+          "-1/3",
+          "1",
+          "-1",
+          "1/3"
+        ],
+        "option_coefficients": [
+          [
+            "1",
+            "2",
+            "1"
+          ],
+          [
+            "1",
+            "-2",
+            "1"
+          ],
+          [
+            "-1",
+            "0",
+            "1"
+          ],
+          [
+            "-1",
+            "2",
+            "-1"
+          ]
+        ],
+        "x_range": [
+          -4,
+          4
+        ],
+        "original_y_range": [
+          -4,
+          4
+        ],
+        "options_y_range": [
+          -4,
+          4
+        ],
+        "unit_aspect_ratio": 1,
+        "major_grid_step": 1,
+        "minor_grid_step": 0.5
+      },
+      "diagram": {
+        "src": "diagrams/q17-original.svg",
+        "alt": "Original graph for Question 17. Cubic curve on equal-scale axes from -4 to 4. Visible reference points: (-1, -2.67), (0, -0.33), (1, -0), (2, 0.33), (3, 2.67).",
+        "title": "Original graph",
+        "caption": "Equal x/y scales. Dark square = 1 unit; light square = half a unit."
+      },
+      "option_diagrams": [
+        {
+          "src": "diagrams/q17-a.svg",
+          "alt": "Option A for Question 17. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-3, 4), (-2, 1), (-1, 0), (0, 1), (1, 4)."
+        },
+        {
+          "src": "diagrams/q17-b.svg",
+          "alt": "Option B for Question 17. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-1, 4), (0, 1), (1, 0), (2, 1), (3, 4)."
+        },
+        {
+          "src": "diagrams/q17-c.svg",
+          "alt": "Option C for Question 17. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, 3), (-1, 0), (0, -1), (1, 0), (2, 3)."
+        },
+        {
+          "src": "diagrams/q17-d.svg",
+          "alt": "Option D for Question 17. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-1, -4), (0, -1), (1, 0), (2, -1), (3, -4)."
+        }
+      ]
+    },
+    {
+      "id": "derivative-graph-18",
+      "section": "Cubics",
+      "title": "Question 18",
+      "prompt": "The blue graph shows y = f(x). Which of A, B, C or D is the graph of its derivative?",
+      "options": [
+        "Graph A",
+        "Graph B",
+        "Graph C",
+        "Graph D"
+      ],
+      "answer": 3,
+      "solution": "Graph D.",
+      "working": "<p>The turning points are at \\(x=-2\\) and \\(x=0\\). The curve rises, falls, then rises, so the derivative is \\(y=x(x+2)\\).</p><p>Algebraic check: \\(f(x)=\\frac{1}{3}x^{3}+x^{2}\\), so \\(f'(x)=x^{2}+2x\\).</p>",
+      "source_ref": "Original",
+      "graph_spec": {
+        "original_coefficients": [
+          "0",
+          "0",
+          "1",
+          "1/3"
+        ],
+        "option_coefficients": [
+          [
+            "0",
+            "-2",
+            "1"
+          ],
+          [
+            "1",
+            "2",
+            "1"
+          ],
+          [
+            "0",
+            "-2",
+            "-1"
+          ],
+          [
+            "0",
+            "2",
+            "1"
+          ]
+        ],
+        "x_range": [
+          -4,
+          4
+        ],
+        "original_y_range": [
+          -4,
+          4
+        ],
+        "options_y_range": [
+          -4,
+          4
+        ],
+        "unit_aspect_ratio": 1,
+        "major_grid_step": 1,
+        "minor_grid_step": 0.5
+      },
+      "diagram": {
+        "src": "diagrams/q18-original.svg",
+        "alt": "Original graph for Question 18. Cubic curve on equal-scale axes from -4 to 4. Visible reference points: (-3, 0), (-2, 1.33), (-1, 0.67), (0, 0), (1, 1.33).",
+        "title": "Original graph",
+        "caption": "Equal x/y scales. Dark square = 1 unit; light square = half a unit."
+      },
+      "option_diagrams": [
+        {
+          "src": "diagrams/q18-a.svg",
+          "alt": "Option A for Question 18. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-1, 3), (0, 0), (1, -1), (2, 0), (3, 3)."
+        },
+        {
+          "src": "diagrams/q18-b.svg",
+          "alt": "Option B for Question 18. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-3, 4), (-2, 1), (-1, 0), (0, 1), (1, 4)."
+        },
+        {
+          "src": "diagrams/q18-c.svg",
+          "alt": "Option C for Question 18. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-3, -3), (-2, 0), (-1, 1), (0, 0), (1, -3)."
+        },
+        {
+          "src": "diagrams/q18-d.svg",
+          "alt": "Option D for Question 18. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-3, 3), (-2, 0), (-1, -1), (0, 0), (1, 3)."
+        }
+      ]
+    },
+    {
+      "id": "derivative-graph-19",
+      "section": "Extension: quartics",
+      "title": "Question 19",
+      "prompt": "The blue graph shows y = f(x). Which of A, B, C or D is the graph of its derivative?",
+      "options": [
+        "Graph A",
+        "Graph B",
+        "Graph C",
+        "Graph D"
+      ],
+      "answer": 0,
+      "solution": "Graph A.",
+      "working": "<p>The W-shaped curve has three turning points. The gradient signs are negative, positive, negative, positive; the derivative is \\(y=x^3-2x\\).</p><p>Algebraic check: \\(f(x)=\\frac{1}{4}x^{4}-x^{2}\\), so \\(f'(x)=x^{3}-2x\\).</p>",
+      "source_ref": "Original",
+      "graph_spec": {
+        "original_coefficients": [
+          "0",
+          "0",
+          "-1",
+          "0",
+          "1/4"
+        ],
+        "option_coefficients": [
+          [
+            "0",
+            "-2",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "2",
+            "0",
+            "-1"
+          ],
+          [
+            "-2",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        "x_range": [
+          -4,
+          4
+        ],
+        "original_y_range": [
+          -4,
+          4
+        ],
+        "options_y_range": [
+          -4,
+          4
+        ],
+        "unit_aspect_ratio": 1,
+        "major_grid_step": 1,
+        "minor_grid_step": 0.5
+      },
+      "diagram": {
+        "src": "diagrams/q19-original.svg",
+        "alt": "Original graph for Question 19. Quartic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, 0), (-1, -0.75), (0, 0), (1, -0.75), (2, 0).",
+        "title": "Original graph",
+        "caption": "Equal x/y scales. Dark square = 1 unit; light square = half a unit."
+      },
+      "option_diagrams": [
+        {
+          "src": "diagrams/q19-a.svg",
+          "alt": "Option A for Question 19. Cubic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, -4), (-1, 1), (0, 0), (1, -1), (2, 4)."
+        },
+        {
+          "src": "diagrams/q19-b.svg",
+          "alt": "Option B for Question 19. Cubic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, 4), (-1, -1), (0, 0), (1, 1), (2, -4)."
+        },
+        {
+          "src": "diagrams/q19-c.svg",
+          "alt": "Option C for Question 19. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, 2), (-1, -1), (0, -2), (1, -1), (2, 2)."
+        },
+        {
+          "src": "diagrams/q19-d.svg",
+          "alt": "Option D for Question 19. Cubic curve on equal-scale axes from -4 to 4. Visible reference points: (-1, -1), (0, 0), (1, 1)."
+        }
+      ]
+    },
+    {
+      "id": "derivative-graph-20",
+      "section": "Extension: quartics",
+      "title": "Question 20",
+      "prompt": "The blue graph shows y = f(x). Which of A, B, C or D is the graph of its derivative?",
+      "options": [
+        "Graph A",
+        "Graph B",
+        "Graph C",
+        "Graph D"
+      ],
+      "answer": 2,
+      "solution": "Graph C.",
+      "working": "<p>The inverted W-shaped curve has three turning points. The gradient signs are positive, negative, positive, negative; the derivative is \\(y=2x-x^3\\).</p><p>Algebraic check: \\(f(x)=-\\frac{1}{4}x^{4}+x^{2}\\), so \\(f'(x)=-x^{3}+2x\\).</p>",
+      "source_ref": "Original",
+      "graph_spec": {
+        "original_coefficients": [
+          "0",
+          "0",
+          "1",
+          "0",
+          "-1/4"
+        ],
+        "option_coefficients": [
+          [
+            "0",
+            "-2",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-1"
+          ],
+          [
+            "0",
+            "2",
+            "0",
+            "-1"
+          ],
+          [
+            "2",
+            "0",
+            "-3"
+          ]
+        ],
+        "x_range": [
+          -4,
+          4
+        ],
+        "original_y_range": [
+          -4,
+          4
+        ],
+        "options_y_range": [
+          -4,
+          4
+        ],
+        "unit_aspect_ratio": 1,
+        "major_grid_step": 1,
+        "minor_grid_step": 0.5
+      },
+      "diagram": {
+        "src": "diagrams/q20-original.svg",
+        "alt": "Original graph for Question 20. Quartic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, 0), (-1, 0.75), (0, 0), (1, 0.75), (2, 0).",
+        "title": "Original graph",
+        "caption": "Equal x/y scales. Dark square = 1 unit; light square = half a unit."
+      },
+      "option_diagrams": [
+        {
+          "src": "diagrams/q20-a.svg",
+          "alt": "Option A for Question 20. Cubic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, -4), (-1, 1), (0, 0), (1, -1), (2, 4)."
+        },
+        {
+          "src": "diagrams/q20-b.svg",
+          "alt": "Option B for Question 20. Cubic curve on equal-scale axes from -4 to 4. Visible reference points: (-1, 1), (0, 0), (1, -1)."
+        },
+        {
+          "src": "diagrams/q20-c.svg",
+          "alt": "Option C for Question 20. Cubic curve on equal-scale axes from -4 to 4. Visible reference points: (-2, 4), (-1, -1), (0, 0), (1, 1), (2, -4)."
+        },
+        {
+          "src": "diagrams/q20-d.svg",
+          "alt": "Option D for Question 20. Parabolic curve on equal-scale axes from -4 to 4. Visible reference points: (-1, -1), (0, 2), (1, -1)."
+        }
+      ]
+    }
+  ]
+}
